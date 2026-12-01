@@ -602,7 +602,7 @@ document.getElementById("v-mes").onchange = (ev) => {
   else { estado.vista = "mes"; estado.mes = v; }
   pintar();
 };
-document.getElementById("recargar").onclick = () => cargarDatos();
+document.getElementById("recargar").onclick = () => refrescar(true);
 document.getElementById("fichero").onchange = (e) => { procesar([...e.target.files]); e.target.value = ""; };
 const zona = document.getElementById("carga");
 ["dragenter", "dragover"].forEach((t) => document.addEventListener(t, (e) => { e.preventDefault(); zona.classList.add("drag"); }));
@@ -612,7 +612,17 @@ document.addEventListener("drop", (e) => {
   if (f.length) { document.getElementById("manual").open = true; procesar(f); }
 });
 
-cargarDatos();
+// Refresco automático: al volver a la app (iPhone la reanuda sin recargar la página)
+let ultimaCarga = 0, cargando = false;
+async function refrescar(forzar) {
+  if (cargando || (!forzar && Date.now() - ultimaCarga < 60000)) return;
+  cargando = true;
+  try { await cargarDatos(); } finally { ultimaCarga = Date.now(); cargando = false; }
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refrescar(false); });
+window.addEventListener("pageshow", (e) => { if (e.persisted) refrescar(false); });
+window.addEventListener("online", () => refrescar(true));
+refrescar(true);
 </script>
 </body>
 </html>
