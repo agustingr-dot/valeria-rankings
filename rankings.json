@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:45:54+00:00",
+ "generado": "2026-12-19T01:33:40+00:00",
  "moneda": "USD",
  "metodologia": "Portfolio Visualizer: rentabilidad t-12 a t-1, vol 3m hasta t-1",
  "estrategias": {
@@ -7,7 +7,7 @@
    "titulo": "Sectorial",
    "esperados": 7,
    "activos": 7,
-   "ultimoDato": "2026-12-18",
+   "ultimoDato": "2026-12-17",
    "mesIncompleto": true,
    "avisos": [],
    "notas": [],
@@ -21,8 +21,8 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 2.83944,
-       "mom": 0.466617,
+       "score": 2.839439,
+       "mom": 0.466616,
        "vol": 0.164334,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -39,7 +39,7 @@
       {
        "senal": "VNQ",
        "pos": 3,
-       "score": 0.097474,
+       "score": 0.097473,
        "mom": 0.021988,
        "vol": 0.225578,
        "nombre": "Inmobiliario",
@@ -57,7 +57,7 @@
       {
        "senal": "XLV",
        "pos": 5,
-       "score": -0.191942,
+       "score": -0.191939,
        "mom": -0.021658,
        "vol": 0.112838,
        "nombre": "Salud",
@@ -66,8 +66,8 @@
       {
        "senal": "XLP",
        "pos": 6,
-       "score": -0.293603,
-       "mom": -0.034366,
+       "score": -0.293609,
+       "mom": -0.034367,
        "vol": 0.117051,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
@@ -92,8 +92,8 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 2.56572,
-       "mom": 0.399597,
+       "score": 2.565721,
+       "mom": 0.399598,
        "vol": 0.155745,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -110,7 +110,7 @@
       {
        "senal": "XLV",
        "pos": 3,
-       "score": 0.33834,
+       "score": 0.338339,
        "mom": 0.039723,
        "vol": 0.117406,
        "nombre": "Salud",
@@ -119,17 +119,17 @@
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 0.055978,
-       "mom": 0.013128,
-       "vol": 0.234515,
+       "score": 0.055977,
+       "mom": 0.013127,
+       "vol": 0.234516,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
       },
       {
        "senal": "XLP",
        "pos": 5,
-       "score": 0.021373,
-       "mom": 0.002713,
+       "score": 0.021372,
+       "mom": 0.002712,
        "vol": 0.126917,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
@@ -163,18 +163,18 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 3.014487,
+       "score": 3.014483,
        "mom": 0.430205,
-       "vol": 0.142712,
+       "vol": 0.142713,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
       },
       {
        "senal": "XLV",
        "pos": 2,
-       "score": 1.168858,
+       "score": 1.168855,
        "mom": 0.122311,
-       "vol": 0.104641,
+       "vol": 0.104642,
        "nombre": "Salud",
        "compra": "SXLV.L"
       },
@@ -190,7 +190,7 @@
       {
        "senal": "XLP",
        "pos": 4,
-       "score": 0.349995,
+       "score": 0.349997,
        "mom": 0.039201,
        "vol": 0.112004,
        "nombre": "Consumo básico",
@@ -201,14 +201,14 @@
        "pos": 5,
        "score": 0.173548,
        "mom": 0.033253,
-       "vol": 0.191606,
+       "vol": 0.191607,
        "nombre": "Energía",
        "compra": "SXLE.L"
       },
       {
        "senal": "VNQ",
        "pos": 6,
-       "score": 0.100276,
+       "score": 0.100274,
        "mom": 0.021796,
        "vol": 0.217359,
        "nombre": "Inmobiliario",
@@ -234,7 +234,7 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 2.555331,
+       "score": 2.555325,
        "mom": 0.375222,
        "vol": 0.146839,
        "nombre": "Tecnología",
@@ -243,8 +243,8 @@
       {
        "senal": "XLV",
        "pos": 2,
-       "score": 1.323797,
-       "mom": 0.132908,
+       "score": 1.323798,
+       "mom": 0.132909,
        "vol": 0.100399,
        "nombre": "Salud",
        "compra": "SXLV.L"
@@ -252,9 +252,9 @@
       {
        "senal": "XLE",
        "pos": 3,
-       "score": 0.373489,
-       "mom": 0.067015,
-       "vol": 0.179428,
+       "score": 0.373485,
+       "mom": 0.067014,
+       "vol": 0.179429,
        "nombre": "Energía",
        "compra": "SXLE.L"
       },
@@ -263,7 +263,7 @@
        "pos": 4,
        "score": 0.342873,
        "mom": 0.06497,
-       "vol": 0.189486,
+       "vol": 0.189487,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
       },
@@ -279,8 +279,8 @@
       {
        "senal": "XLP",
        "pos": 6,
-       "score": 0.156252,
-       "mom": 0.018051,
+       "score": 0.156249,
+       "mom": 0.01805,
        "vol": 0.115523,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
@@ -288,7 +288,7 @@
       {
        "senal": "XLU",
        "pos": 7,
-       "score": -0.326659,
+       "score": -0.326658,
        "mom": -0.058927,
        "vol": 0.180393,
        "nombre": "Utilities",
@@ -305,7 +305,7 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 2.453172,
+       "score": 2.453168,
        "mom": 0.385717,
        "vol": 0.157232,
        "nombre": "Tecnología",
@@ -314,7 +314,7 @@
       {
        "senal": "XLV",
        "pos": 2,
-       "score": 1.387707,
+       "score": 1.387719,
        "mom": 0.124494,
        "vol": 0.089712,
        "nombre": "Salud",
@@ -332,25 +332,25 @@
       {
        "senal": "XLE",
        "pos": 4,
-       "score": 0.914601,
-       "mom": 0.147055,
-       "vol": 0.160785,
+       "score": 0.914598,
+       "mom": 0.147054,
+       "vol": 0.160786,
        "nombre": "Energía",
        "compra": "SXLE.L"
       },
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.488115,
+       "score": 0.488112,
        "mom": 0.082359,
-       "vol": 0.168728,
+       "vol": 0.168729,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
       },
       {
        "senal": "XLP",
        "pos": 6,
-       "score": 0.154861,
+       "score": 0.15486,
        "mom": 0.014775,
        "vol": 0.095406,
        "nombre": "Consumo básico",
@@ -359,7 +359,7 @@
       {
        "senal": "XLU",
        "pos": 7,
-       "score": -0.094198,
+       "score": -0.094197,
        "mom": -0.015669,
        "vol": 0.166341,
        "nombre": "Utilities",
@@ -376,7 +376,7 @@
       {
        "senal": "XLE",
        "pos": 1,
-       "score": 1.734851,
+       "score": 1.734853,
        "mom": 0.262935,
        "vol": 0.151561,
        "nombre": "Energía",
@@ -385,8 +385,8 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.333911,
-       "mom": 0.228274,
+       "score": 1.333909,
+       "mom": 0.228275,
        "vol": 0.171132,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -403,7 +403,7 @@
       {
        "senal": "XLV",
        "pos": 4,
-       "score": 1.112649,
+       "score": 1.112652,
        "mom": 0.115797,
        "vol": 0.104073,
        "nombre": "Salud",
@@ -412,7 +412,7 @@
       {
        "senal": "XLP",
        "pos": 5,
-       "score": 0.733029,
+       "score": 0.733026,
        "mom": 0.069205,
        "vol": 0.094409,
        "nombre": "Consumo básico",
@@ -421,7 +421,7 @@
       {
        "senal": "XLU",
        "pos": 6,
-       "score": 0.386427,
+       "score": 0.386426,
        "mom": 0.063091,
        "vol": 0.163268,
        "nombre": "Utilities",
@@ -447,7 +447,7 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 1.45666,
+       "score": 1.456659,
        "mom": 0.226518,
        "vol": 0.155505,
        "nombre": "Tecnología",
@@ -465,7 +465,7 @@
       {
        "senal": "XLE",
        "pos": 3,
-       "score": 1.16429,
+       "score": 1.164295,
        "mom": 0.177228,
        "vol": 0.152219,
        "nombre": "Energía",
@@ -492,7 +492,7 @@
       {
        "senal": "XLP",
        "pos": 6,
-       "score": 0.672347,
+       "score": 0.672348,
        "mom": 0.065552,
        "vol": 0.097497,
        "nombre": "Consumo básico",
@@ -501,7 +501,7 @@
       {
        "senal": "VNQ",
        "pos": 7,
-       "score": 0.150417,
+       "score": 0.150416,
        "mom": 0.02697,
        "vol": 0.179301,
        "nombre": "Inmobiliario",
@@ -545,7 +545,7 @@
       {
        "senal": "XLE",
        "pos": 4,
-       "score": 0.462743,
+       "score": 0.462744,
        "mom": 0.076866,
        "vol": 0.166109,
        "nombre": "Energía",
@@ -554,7 +554,7 @@
       {
        "senal": "XLP",
        "pos": 5,
-       "score": 0.410491,
+       "score": 0.41049,
        "mom": 0.040874,
        "vol": 0.099573,
        "nombre": "Consumo básico",
@@ -563,16 +563,16 @@
       {
        "senal": "XLU",
        "pos": 6,
-       "score": 0.342004,
+       "score": 0.342008,
        "mom": 0.05078,
-       "vol": 0.148478,
+       "vol": 0.148477,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "VNQ",
        "pos": 7,
-       "score": 0.151523,
+       "score": 0.151524,
        "mom": 0.025371,
        "vol": 0.167438,
        "nombre": "Inmobiliario",
@@ -598,7 +598,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.490807,
+       "score": 1.490808,
        "mom": 0.25485,
        "vol": 0.170948,
        "nombre": "Tecnología",
@@ -607,7 +607,7 @@
       {
        "senal": "XLV",
        "pos": 3,
-       "score": 1.41995,
+       "score": 1.419955,
        "mom": 0.141467,
        "vol": 0.099628,
        "nombre": "Salud",
@@ -616,17 +616,17 @@
       {
        "senal": "XLU",
        "pos": 4,
-       "score": 1.341708,
+       "score": 1.341711,
        "mom": 0.195763,
-       "vol": 0.145906,
+       "vol": 0.145905,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 1.031947,
-       "mom": 0.145472,
+       "score": 1.031943,
+       "mom": 0.145471,
        "vol": 0.140968,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
@@ -634,7 +634,7 @@
       {
        "senal": "XLP",
        "pos": 6,
-       "score": 1.007302,
+       "score": 1.007304,
        "mom": 0.101619,
        "vol": 0.100882,
        "nombre": "Consumo básico",
@@ -643,7 +643,7 @@
       {
        "senal": "XLE",
        "pos": 7,
-       "score": 0.510012,
+       "score": 0.510011,
        "mom": 0.08337,
        "vol": 0.163467,
        "nombre": "Energía",
@@ -660,16 +660,16 @@
       {
        "senal": "XLU",
        "pos": 1,
-       "score": 2.351944,
+       "score": 2.351955,
        "mom": 0.328202,
-       "vol": 0.139545,
+       "vol": 0.139544,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "XLP",
        "pos": 2,
-       "score": 2.22623,
+       "score": 2.226229,
        "mom": 0.226273,
        "vol": 0.10164,
        "nombre": "Consumo básico",
@@ -687,7 +687,7 @@
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 2.104244,
+       "score": 2.104245,
        "mom": 0.299678,
        "vol": 0.142416,
        "nombre": "Inmobiliario",
@@ -696,7 +696,7 @@
       {
        "senal": "XLV",
        "pos": 5,
-       "score": 2.034412,
+       "score": 2.034422,
        "mom": 0.235785,
        "vol": 0.115898,
        "nombre": "Salud",
@@ -705,7 +705,7 @@
       {
        "senal": "QQQ",
        "pos": 6,
-       "score": 1.57971,
+       "score": 1.579711,
        "mom": 0.3366,
        "vol": 0.213077,
        "nombre": "Tecnología",
@@ -731,16 +731,16 @@
       {
        "senal": "XLU",
        "pos": 1,
-       "score": 2.953862,
+       "score": 2.953873,
        "mom": 0.397875,
-       "vol": 0.134697,
+       "vol": 0.134696,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "VNQ",
        "pos": 2,
-       "score": 2.825725,
+       "score": 2.825722,
        "mom": 0.392606,
        "vol": 0.13894,
        "nombre": "Inmobiliario",
@@ -749,7 +749,7 @@
       {
        "senal": "XLP",
        "pos": 3,
-       "score": 2.66552,
+       "score": 2.665521,
        "mom": 0.257471,
        "vol": 0.096593,
        "nombre": "Consumo básico",
@@ -767,7 +767,7 @@
       {
        "senal": "XLV",
        "pos": 5,
-       "score": 2.098316,
+       "score": 2.098322,
        "mom": 0.256287,
        "vol": 0.122139,
        "nombre": "Salud",
@@ -776,7 +776,7 @@
       {
        "senal": "QQQ",
        "pos": 6,
-       "score": 1.716003,
+       "score": 1.716004,
        "mom": 0.400569,
        "vol": 0.233431,
        "nombre": "Tecnología",
@@ -785,8 +785,8 @@
       {
        "senal": "XLE",
        "pos": 7,
-       "score": 0.338199,
-       "mom": 0.066102,
+       "score": 0.338197,
+       "mom": 0.066101,
        "vol": 0.195452,
        "nombre": "Energía",
        "compra": "SXLE.L"
@@ -811,17 +811,17 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 2.144492,
+       "score": 2.144491,
        "mom": 0.315177,
-       "vol": 0.14697,
+       "vol": 0.146971,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "XLP",
        "pos": 3,
-       "score": 1.695171,
-       "mom": 0.165738,
+       "score": 1.695173,
+       "mom": 0.165739,
        "vol": 0.097771,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
@@ -829,7 +829,7 @@
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 1.444737,
+       "score": 1.444738,
        "mom": 0.200786,
        "vol": 0.138978,
        "nombre": "Inmobiliario",
@@ -838,16 +838,16 @@
       {
        "senal": "QQQ",
        "pos": 5,
-       "score": 1.223374,
+       "score": 1.223375,
        "mom": 0.252909,
-       "vol": 0.206731,
+       "vol": 0.20673,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
       },
       {
        "senal": "XLV",
        "pos": 6,
-       "score": 1.185858,
+       "score": 1.185855,
        "mom": 0.136203,
        "vol": 0.114856,
        "nombre": "Salud",
@@ -856,7 +856,7 @@
       {
        "senal": "XLE",
        "pos": 7,
-       "score": 0.405931,
+       "score": 0.40593,
        "mom": 0.083452,
        "vol": 0.205581,
        "nombre": "Energía",
@@ -873,9 +873,9 @@
       {
        "senal": "XLU",
        "pos": 1,
-       "score": 2.112285,
+       "score": 2.112284,
        "mom": 0.339973,
-       "vol": 0.16095,
+       "vol": 0.160951,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
@@ -883,7 +883,7 @@
        "senal": "XLP",
        "pos": 2,
        "score": 1.85645,
-       "mom": 0.178876,
+       "mom": 0.178877,
        "vol": 0.096354,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
@@ -910,7 +910,7 @@
        "senal": "VNQ",
        "pos": 5,
        "score": 1.049347,
-       "mom": 0.143885,
+       "mom": 0.143886,
        "vol": 0.137119,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
@@ -918,7 +918,7 @@
       {
        "senal": "XLE",
        "pos": 6,
-       "score": 0.859956,
+       "score": 0.859957,
        "mom": 0.167427,
        "vol": 0.194692,
        "nombre": "Energía",
@@ -927,7 +927,7 @@
       {
        "senal": "XLV",
        "pos": 7,
-       "score": 0.851451,
+       "score": 0.851448,
        "mom": 0.093092,
        "vol": 0.109334,
        "nombre": "Salud",
@@ -953,8 +953,8 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.645777,
-       "mom": 0.270848,
+       "score": 1.645773,
+       "mom": 0.270849,
        "vol": 0.164572,
        "nombre": "Utilities",
        "compra": "SXLU.L"
@@ -962,7 +962,7 @@
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 1.353654,
+       "score": 1.353653,
        "mom": 0.233346,
        "vol": 0.172382,
        "nombre": "Tecnología",
@@ -971,7 +971,7 @@
       {
        "senal": "XLP",
        "pos": 4,
-       "score": 1.099335,
+       "score": 1.099336,
        "mom": 0.108327,
        "vol": 0.098539,
        "nombre": "Consumo básico",
@@ -989,7 +989,7 @@
       {
        "senal": "XLE",
        "pos": 6,
-       "score": 0.320001,
+       "score": 0.320002,
        "mom": 0.061034,
        "vol": 0.19073,
        "nombre": "Energía",
@@ -998,7 +998,7 @@
       {
        "senal": "XLV",
        "pos": 7,
-       "score": -0.03797,
+       "score": -0.037968,
        "mom": -0.004455,
        "vol": 0.117327,
        "nombre": "Salud",
@@ -1033,8 +1033,8 @@
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 1.050056,
-       "mom": 0.196796,
+       "score": 1.050057,
+       "mom": 0.196797,
        "vol": 0.187415,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -1042,7 +1042,7 @@
       {
        "senal": "XLP",
        "pos": 4,
-       "score": 0.762856,
+       "score": 0.762858,
        "mom": 0.09066,
        "vol": 0.118842,
        "nombre": "Consumo básico",
@@ -1051,7 +1051,7 @@
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.540299,
+       "score": 0.540298,
        "mom": 0.100408,
        "vol": 0.185838,
        "nombre": "Inmobiliario",
@@ -1060,7 +1060,7 @@
       {
        "senal": "XLE",
        "pos": 6,
-       "score": 0.270095,
+       "score": 0.270096,
        "mom": 0.051155,
        "vol": 0.189396,
        "nombre": "Energía",
@@ -1069,7 +1069,7 @@
       {
        "senal": "XLV",
        "pos": 7,
-       "score": 0.221536,
+       "score": 0.221534,
        "mom": 0.03026,
        "vol": 0.136594,
        "nombre": "Salud",
@@ -1095,7 +1095,7 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.384922,
+       "score": 1.384925,
        "mom": 0.234821,
        "vol": 0.169555,
        "nombre": "Utilities",
@@ -1104,7 +1104,7 @@
       {
        "senal": "XLP",
        "pos": 3,
-       "score": 0.855048,
+       "score": 0.855049,
        "mom": 0.110406,
        "vol": 0.129122,
        "nombre": "Consumo básico",
@@ -1113,7 +1113,7 @@
       {
        "senal": "QQQ",
        "pos": 4,
-       "score": 0.766727,
+       "score": 0.766728,
        "mom": 0.149782,
        "vol": 0.195353,
        "nombre": "Tecnología",
@@ -1122,8 +1122,8 @@
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.687548,
-       "mom": 0.119281,
+       "score": 0.687549,
+       "mom": 0.119282,
        "vol": 0.173488,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
@@ -1131,7 +1131,7 @@
       {
        "senal": "XLV",
        "pos": 6,
-       "score": 0.157742,
+       "score": 0.157739,
        "mom": 0.020447,
        "vol": 0.129625,
        "nombre": "Salud",
@@ -1166,17 +1166,17 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.250757,
+       "score": 1.250761,
        "mom": 0.217561,
-       "vol": 0.173944,
+       "vol": 0.173943,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "VNQ",
        "pos": 3,
-       "score": 1.070219,
-       "mom": 0.184407,
+       "score": 1.070221,
+       "mom": 0.184406,
        "vol": 0.172307,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
@@ -1186,7 +1186,7 @@
        "pos": 4,
        "score": 0.729299,
        "mom": 0.109842,
-       "vol": 0.150613,
+       "vol": 0.150614,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
       },
@@ -1202,9 +1202,9 @@
       {
        "senal": "XLV",
        "pos": 6,
-       "score": 0.452859,
-       "mom": 0.057271,
-       "vol": 0.126464,
+       "score": 0.452857,
+       "mom": 0.05727,
+       "vol": 0.126465,
        "nombre": "Salud",
        "compra": "SXLV.L"
       },
@@ -1246,16 +1246,16 @@
       {
        "senal": "XLP",
        "pos": 3,
-       "score": 0.439387,
-       "mom": 0.085561,
-       "vol": 0.194727,
+       "score": 0.439385,
+       "mom": 0.08556,
+       "vol": 0.194728,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
       },
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 0.435888,
+       "score": 0.435889,
        "mom": 0.105106,
        "vol": 0.241131,
        "nombre": "Inmobiliario",
@@ -1284,7 +1284,7 @@
        "pos": 7,
        "score": -0.276103,
        "mom": -0.107871,
-       "vol": 0.39069,
+       "vol": 0.390691,
        "nombre": "Energía",
        "compra": "SXLE.L"
       }
@@ -1308,25 +1308,25 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.057043,
+       "score": 1.057044,
        "mom": 0.229067,
-       "vol": 0.216706,
+       "vol": 0.216705,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "XLP",
        "pos": 3,
-       "score": 0.531756,
+       "score": 0.531754,
        "mom": 0.101416,
-       "vol": 0.190719,
+       "vol": 0.19072,
        "nombre": "Consumo básico",
        "compra": "SXLP.L"
       },
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 0.387255,
+       "score": 0.387256,
        "mom": 0.096919,
        "vol": 0.25027,
        "nombre": "Inmobiliario",
@@ -1355,7 +1355,7 @@
        "pos": 7,
        "score": -0.324759,
        "mom": -0.078868,
-       "vol": 0.242852,
+       "vol": 0.242853,
        "nombre": "Salud",
        "compra": "SXLV.L"
       }
@@ -1379,7 +1379,7 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 0.748403,
+       "score": 0.748407,
        "mom": 0.154863,
        "vol": 0.206924,
        "nombre": "Utilities",
@@ -1388,7 +1388,7 @@
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 0.490938,
+       "score": 0.490939,
        "mom": 0.177645,
        "vol": 0.361849,
        "nombre": "Tecnología",
@@ -1397,7 +1397,7 @@
       {
        "senal": "XLP",
        "pos": 4,
-       "score": 0.374304,
+       "score": 0.374301,
        "mom": 0.066384,
        "vol": 0.177353,
        "nombre": "Consumo básico",
@@ -1450,8 +1450,8 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.382011,
-       "mom": 0.193018,
+       "score": 1.382013,
+       "mom": 0.193019,
        "vol": 0.139665,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -1459,7 +1459,7 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 1.152156,
+       "score": 1.152161,
        "mom": 0.155989,
        "vol": 0.135389,
        "nombre": "Utilities",
@@ -1468,7 +1468,7 @@
       {
        "senal": "XLE",
        "pos": 4,
-       "score": -0.070234,
+       "score": -0.070235,
        "mom": -0.013077,
        "vol": 0.186189,
        "nombre": "Energía",
@@ -1477,7 +1477,7 @@
       {
        "senal": "XLP",
        "pos": 5,
-       "score": -0.076862,
+       "score": -0.076861,
        "mom": -0.008631,
        "vol": 0.112289,
        "nombre": "Consumo básico",
@@ -1495,9 +1495,9 @@
       {
        "senal": "XLV",
        "pos": 7,
-       "score": -0.804992,
+       "score": -0.804991,
        "mom": -0.156182,
-       "vol": 0.194016,
+       "vol": 0.194017,
        "nombre": "Salud",
        "compra": "SXLV.L"
       }
@@ -1521,8 +1521,8 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.448501,
-       "mom": 0.173632,
+       "score": 1.448499,
+       "mom": 0.173631,
        "vol": 0.11987,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -1530,7 +1530,7 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 0.55308,
+       "score": 0.553081,
        "mom": 0.0673,
        "vol": 0.121682,
        "nombre": "Utilities",
@@ -1539,7 +1539,7 @@
       {
        "senal": "XLE",
        "pos": 4,
-       "score": 0.319876,
+       "score": 0.319878,
        "mom": 0.054743,
        "vol": 0.171138,
        "nombre": "Energía",
@@ -1548,7 +1548,7 @@
       {
        "senal": "XLP",
        "pos": 5,
-       "score": -0.06853,
+       "score": -0.068527,
        "mom": -0.007405,
        "vol": 0.108056,
        "nombre": "Consumo básico",
@@ -1566,9 +1566,9 @@
       {
        "senal": "XLV",
        "pos": 7,
-       "score": -0.647401,
+       "score": -0.647399,
        "mom": -0.09591,
-       "vol": 0.148146,
+       "vol": 0.148147,
        "nombre": "Salud",
        "compra": "SXLV.L"
       }
@@ -1592,7 +1592,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 2.267273,
+       "score": 2.267272,
        "mom": 0.247515,
        "vol": 0.109169,
        "nombre": "Tecnología",
@@ -1601,9 +1601,9 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 0.991429,
+       "score": 0.991424,
        "mom": 0.12341,
-       "vol": 0.124477,
+       "vol": 0.124478,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
@@ -1628,7 +1628,7 @@
       {
        "senal": "XLP",
        "pos": 6,
-       "score": 0.042649,
+       "score": 0.04265,
        "mom": 0.004443,
        "vol": 0.104169,
        "nombre": "Consumo básico",
@@ -1639,7 +1639,7 @@
        "pos": 7,
        "score": -0.223245,
        "mom": -0.035502,
-       "vol": 0.159026,
+       "vol": 0.159027,
        "nombre": "Salud",
        "compra": "SXLV.L"
       }
@@ -1663,7 +1663,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.630167,
+       "score": 1.630169,
        "mom": 0.24076,
        "vol": 0.14769,
        "nombre": "Tecnología",
@@ -1672,16 +1672,16 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 0.844958,
+       "score": 0.844952,
        "mom": 0.10596,
-       "vol": 0.125402,
+       "vol": 0.125403,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "XLV",
        "pos": 4,
-       "score": -0.028367,
+       "score": -0.028366,
        "mom": -0.003958,
        "vol": 0.139525,
        "nombre": "Salud",
@@ -1690,8 +1690,8 @@
       {
        "senal": "XLE",
        "pos": 5,
-       "score": -0.286131,
-       "mom": -0.046776,
+       "score": -0.28613,
+       "mom": -0.046775,
        "vol": 0.163476,
        "nombre": "Energía",
        "compra": "SXLE.L"
@@ -1699,9 +1699,9 @@
       {
        "senal": "VNQ",
        "pos": 6,
-       "score": -0.411729,
+       "score": -0.411728,
        "mom": -0.055227,
-       "vol": 0.134136,
+       "vol": 0.134135,
        "nombre": "Inmobiliario",
        "compra": "XRES.L"
       },
@@ -1734,26 +1734,26 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.802232,
+       "score": 1.802225,
        "mom": 0.222429,
-       "vol": 0.123418,
+       "vol": 0.123419,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 1.260118,
+       "score": 1.260123,
        "mom": 0.215871,
-       "vol": 0.17131,
+       "vol": 0.171309,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
       },
       {
        "senal": "XLV",
        "pos": 4,
-       "score": 1.139663,
-       "mom": 0.161174,
+       "score": 1.139661,
+       "mom": 0.161173,
        "vol": 0.141422,
        "nombre": "Salud",
        "compra": "SXLV.L"
@@ -1763,7 +1763,7 @@
        "pos": 5,
        "score": 0.473512,
        "mom": 0.081966,
-       "vol": 0.173101,
+       "vol": 0.173102,
        "nombre": "Energía",
        "compra": "SXLE.L"
       },
@@ -1805,7 +1805,7 @@
       {
        "senal": "XLU",
        "pos": 2,
-       "score": 1.023714,
+       "score": 1.023712,
        "mom": 0.127617,
        "vol": 0.124661,
        "nombre": "Utilities",
@@ -1814,9 +1814,9 @@
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 1.017371,
+       "score": 1.017373,
        "mom": 0.182151,
-       "vol": 0.179041,
+       "vol": 0.17904,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
       },
@@ -1841,7 +1841,7 @@
       {
        "senal": "VNQ",
        "pos": 6,
-       "score": 0.129356,
+       "score": 0.129357,
        "mom": 0.015694,
        "vol": 0.121327,
        "nombre": "Inmobiliario",
@@ -1850,7 +1850,7 @@
       {
        "senal": "XLP",
        "pos": 7,
-       "score": 0.091532,
+       "score": 0.091531,
        "mom": 0.010406,
        "vol": 0.113685,
        "nombre": "Consumo básico",
@@ -1876,16 +1876,16 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.428168,
+       "score": 1.428172,
        "mom": 0.22995,
-       "vol": 0.161011,
+       "vol": 0.16101,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
       },
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 0.942328,
+       "score": 0.942327,
        "mom": 0.123086,
        "vol": 0.130619,
        "nombre": "Utilities",
@@ -1894,7 +1894,7 @@
       {
        "senal": "XLE",
        "pos": 4,
-       "score": 0.797382,
+       "score": 0.797381,
        "mom": 0.159455,
        "vol": 0.199973,
        "nombre": "Energía",
@@ -1903,7 +1903,7 @@
       {
        "senal": "XLV",
        "pos": 5,
-       "score": 0.405728,
+       "score": 0.405729,
        "mom": 0.057287,
        "vol": 0.141195,
        "nombre": "Salud",
@@ -1938,7 +1938,7 @@
       {
        "senal": "QQQ",
        "pos": 1,
-       "score": 2.005649,
+       "score": 2.00565,
        "mom": 0.299712,
        "vol": 0.149434,
        "nombre": "Tecnología",
@@ -1956,7 +1956,7 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 1.538291,
+       "score": 1.538294,
        "mom": 0.236459,
        "vol": 0.153715,
        "nombre": "Utilities",
@@ -1983,8 +1983,8 @@
       {
        "senal": "XLV",
        "pos": 6,
-       "score": 0.82405,
-       "mom": 0.112181,
+       "score": 0.824049,
+       "mom": 0.11218,
        "vol": 0.136133,
        "nombre": "Salud",
        "compra": "SXLV.L"
@@ -1992,7 +1992,7 @@
       {
        "senal": "VNQ",
        "pos": 7,
-       "score": 0.759453,
+       "score": 0.759455,
        "mom": 0.087289,
        "vol": 0.114936,
        "nombre": "Inmobiliario",
@@ -2009,7 +2009,7 @@
       {
        "senal": "XLE",
        "pos": 1,
-       "score": 2.6946,
+       "score": 2.694601,
        "mom": 0.57085,
        "vol": 0.21185,
        "nombre": "Energía",
@@ -2018,7 +2018,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.196399,
+       "score": 1.1964,
        "mom": 0.21979,
        "vol": 0.18371,
        "nombre": "Tecnología",
@@ -2027,9 +2027,9 @@
       {
        "senal": "XLU",
        "pos": 3,
-       "score": 1.178488,
+       "score": 1.178489,
        "mom": 0.196346,
-       "vol": 0.166609,
+       "vol": 0.166608,
        "nombre": "Utilities",
        "compra": "SXLU.L"
       },
@@ -2045,7 +2045,7 @@
       {
        "senal": "XLV",
        "pos": 5,
-       "score": 0.411508,
+       "score": 0.411509,
        "mom": 0.062324,
        "vol": 0.151453,
        "nombre": "Salud",
@@ -2054,7 +2054,7 @@
       {
        "senal": "VNQ",
        "pos": 6,
-       "score": 0.310643,
+       "score": 0.310644,
        "mom": 0.044124,
        "vol": 0.142041,
        "nombre": "Inmobiliario",
@@ -2063,7 +2063,7 @@
       {
        "senal": "XLP",
        "pos": 7,
-       "score": 0.196521,
+       "score": 0.196522,
        "mom": 0.029538,
        "vol": 0.150304,
        "nombre": "Consumo básico",
@@ -2089,7 +2089,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.478822,
+       "score": 1.478821,
        "mom": 0.292543,
        "vol": 0.197822,
        "nombre": "Tecnología",
@@ -2107,7 +2107,7 @@
       {
        "senal": "XLU",
        "pos": 4,
-       "score": 1.004923,
+       "score": 1.004924,
        "mom": 0.176347,
        "vol": 0.175483,
        "nombre": "Utilities",
@@ -2125,7 +2125,7 @@
       {
        "senal": "XLV",
        "pos": 6,
-       "score": 0.764023,
+       "score": 0.764022,
        "mom": 0.120278,
        "vol": 0.157427,
        "nombre": "Salud",
@@ -2134,7 +2134,7 @@
       {
        "senal": "XLP",
        "pos": 7,
-       "score": 0.296866,
+       "score": 0.296867,
        "mom": 0.046016,
        "vol": 0.155006,
        "nombre": "Consumo básico",
@@ -2161,7 +2161,7 @@
        "senal": "XLE",
        "pos": 2,
        "score": 1.466095,
-       "mom": 0.358999,
+       "mom": 0.359,
        "vol": 0.244868,
        "nombre": "Energía",
        "compra": "SXLE.L"
@@ -2180,14 +2180,14 @@
        "pos": 4,
        "score": 0.794634,
        "mom": 0.123324,
-       "vol": 0.155196,
+       "vol": 0.155197,
        "nombre": "Salud",
        "compra": "SXLV.L"
       },
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.730782,
+       "score": 0.730783,
        "mom": 0.10642,
        "vol": 0.145625,
        "nombre": "Inmobiliario",
@@ -2196,7 +2196,7 @@
       {
        "senal": "XLU",
        "pos": 6,
-       "score": 0.671831,
+       "score": 0.67183,
        "mom": 0.111169,
        "vol": 0.165471,
        "nombre": "Utilities",
@@ -2205,7 +2205,7 @@
       {
        "senal": "XLP",
        "pos": 7,
-       "score": 0.306954,
+       "score": 0.306955,
        "mom": 0.045107,
        "vol": 0.14695,
        "nombre": "Consumo básico",
@@ -2231,7 +2231,7 @@
       {
        "senal": "QQQ",
        "pos": 2,
-       "score": 1.303095,
+       "score": 1.303094,
        "mom": 0.309617,
        "vol": 0.237601,
        "nombre": "Tecnología",
@@ -2311,8 +2311,8 @@
       {
        "senal": "QQQ",
        "pos": 3,
-       "score": 0.831003,
-       "mom": 0.211962,
+       "score": 0.831005,
+       "mom": 0.211963,
        "vol": 0.255068,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -2320,7 +2320,7 @@
       {
        "senal": "VNQ",
        "pos": 4,
-       "score": 0.732373,
+       "score": 0.732372,
        "mom": 0.114291,
        "vol": 0.156055,
        "nombre": "Inmobiliario",
@@ -2338,7 +2338,7 @@
       {
        "senal": "XLU",
        "pos": 6,
-       "score": 0.494066,
+       "score": 0.494065,
        "mom": 0.08128,
        "vol": 0.164513,
        "nombre": "Utilities",
@@ -2400,7 +2400,7 @@
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.560869,
+       "score": 0.56087,
        "mom": 0.0854,
        "vol": 0.152263,
        "nombre": "Inmobiliario",
@@ -2471,7 +2471,7 @@
       {
        "senal": "VNQ",
        "pos": 5,
-       "score": 0.342733,
+       "score": 0.342732,
        "mom": 0.043062,
        "vol": 0.125642,
        "nombre": "Inmobiliario",
@@ -2507,7 +2507,7 @@
        "senal": "XLE",
        "pos": 1,
        "score": 2.749708,
-       "mom": 0.592403,
+       "mom": 0.592402,
        "vol": 0.215442,
        "nombre": "Energía",
        "compra": "SXLE.L"
@@ -2516,7 +2516,7 @@
        "senal": "XLV",
        "pos": 2,
        "score": 1.120192,
-       "mom": 0.192257,
+       "mom": 0.192256,
        "vol": 0.171628,
        "nombre": "Salud",
        "compra": "SXLV.L"
@@ -2533,8 +2533,8 @@
       {
        "senal": "QQQ",
        "pos": 4,
-       "score": 0.637747,
-       "mom": 0.120282,
+       "score": 0.637746,
+       "mom": 0.120281,
        "vol": 0.188604,
        "nombre": "Tecnología",
        "compra": "CNDX.L"
@@ -2596,7 +2596,7 @@
        "senal": "XLV",
        "pos": 3,
        "score": 1.038282,
-       "mom": 0.19879,
+       "mom": 0.198791,
        "vol": 0.191461,
        "nombre": "Salud",
        "compra": "SXLV.L"
@@ -2642,70 +2642,70 @@
    ],
    "provisional": {
     "mesSenal": "2026-12",
-    "fechaSenal": "2026-12-18",
+    "fechaSenal": "2026-12-17",
     "mesDecision": "2027-01",
     "mesCartera": "2027-02",
     "ranking": [
      {
       "senal": "XLV",
       "pos": 1,
-      "score": 0.881259,
-      "mom": 0.172751,
-      "vol": 0.196027,
+      "score": 0.834567,
+      "mom": 0.163271,
+      "vol": 0.195636,
       "nombre": "Salud",
       "compra": "SXLV.L"
      },
      {
       "senal": "XLE",
       "pos": 2,
-      "score": 0.74798,
-      "mom": 0.19999,
-      "vol": 0.267374,
+      "score": 0.65604,
+      "mom": 0.172442,
+      "vol": 0.262853,
       "nombre": "Energía",
       "compra": "SXLE.L"
      },
      {
       "senal": "VNQ",
       "pos": 3,
-      "score": 0.613298,
-      "mom": 0.098212,
-      "vol": 0.160138,
+      "score": 0.539007,
+      "mom": 0.086319,
+      "vol": 0.160145,
       "nombre": "Inmobiliario",
       "compra": "XRES.L"
      },
      {
       "senal": "XLP",
       "pos": 4,
-      "score": 0.5208,
-      "mom": 0.096159,
-      "vol": 0.184638,
+      "score": 0.409146,
+      "mom": 0.074312,
+      "vol": 0.181627,
       "nombre": "Consumo básico",
       "compra": "SXLP.L"
      },
      {
       "senal": "QQQ",
       "pos": 5,
-      "score": 0.265884,
-      "mom": 0.089294,
-      "vol": 0.335838,
+      "score": 0.229258,
+      "mom": 0.076854,
+      "vol": 0.335228,
       "nombre": "Tecnología",
       "compra": "CNDX.L"
      },
      {
       "senal": "XLU",
       "pos": 6,
-      "score": 0.109684,
-      "mom": 0.017687,
-      "vol": 0.161251,
+      "score": 0.051279,
+      "mom": 0.008363,
+      "vol": 0.163089,
       "nombre": "Utilities",
       "compra": "SXLU.L"
      },
      {
       "senal": "GLD",
       "pos": 7,
-      "score": -0.928365,
-      "mom": -0.249355,
-      "vol": 0.268596,
+      "score": -0.886674,
+      "mom": -0.23769,
+      "vol": 0.268069,
       "nombre": "Oro",
       "compra": "SGLD.L"
      }
@@ -2716,7 +2716,7 @@
    "titulo": "Acciones",
    "esperados": 38,
    "activos": 38,
-   "ultimoDato": "2026-12-18",
+   "ultimoDato": "2026-12-17",
    "mesIncompleto": true,
    "avisos": [],
    "notas": [],
@@ -2730,23 +2730,23 @@
       {
        "senal": "NVDA",
        "pos": 1,
-       "score": 6.551628,
+       "score": 6.551625,
        "mom": 2.201494,
-       "vol": 0.336022,
+       "vol": 0.336023,
        "nombre": "Nvidia"
       },
       {
        "senal": "META",
        "pos": 2,
-       "score": 6.24979,
-       "mom": 1.718548,
+       "score": 6.249781,
+       "mom": 1.718547,
        "vol": 0.274977,
        "nombre": "Meta Platforms"
       },
       {
        "senal": "VRT",
        "pos": 3,
-       "score": 4.931923,
+       "score": 4.931916,
        "mom": 2.196194,
        "vol": 0.445302,
        "nombre": "Vertiv"
@@ -2778,8 +2778,8 @@
       {
        "senal": "CRM",
        "pos": 7,
-       "score": 3.215098,
-       "mom": 0.899841,
+       "score": 3.215099,
+       "mom": 0.899842,
        "vol": 0.27988,
        "nombre": "Salesforce"
       },
@@ -2794,9 +2794,9 @@
       {
        "senal": "RELX",
        "pos": 9,
-       "score": 2.931757,
+       "score": 2.931739,
        "mom": 0.421112,
-       "vol": 0.143638,
+       "vol": 0.143639,
        "nombre": "RELX"
       },
       {
@@ -2810,7 +2810,7 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 2.839439,
+       "score": 2.839443,
        "mom": 0.466617,
        "vol": 0.164334,
        "nombre": "Nasdaq-100"
@@ -2818,7 +2818,7 @@
       {
        "senal": "MSFT",
        "pos": 12,
-       "score": 2.747746,
+       "score": 2.74775,
        "mom": 0.593986,
        "vol": 0.216172,
        "nombre": "Microsoft"
@@ -2850,9 +2850,9 @@
       {
        "senal": "AVGO",
        "pos": 16,
-       "score": 2.219058,
-       "mom": 0.685593,
-       "vol": 0.308957,
+       "score": 2.219059,
+       "mom": 0.685592,
+       "vol": 0.308956,
        "nombre": "Broadcom"
       },
       {
@@ -2866,9 +2866,9 @@
       {
        "senal": "LLY",
        "pos": 18,
-       "score": 2.038342,
+       "score": 2.038348,
        "mom": 0.631505,
-       "vol": 0.309813,
+       "vol": 0.309812,
        "nombre": "Eli Lilly"
       },
       {
@@ -2882,7 +2882,7 @@
       {
        "senal": "DELL",
        "pos": 20,
-       "score": 1.965868,
+       "score": 1.965869,
        "mom": 0.942376,
        "vol": 0.479369,
        "nombre": "Dell Technologies"
@@ -2890,7 +2890,7 @@
       {
        "senal": "INTU",
        "pos": 21,
-       "score": 1.965746,
+       "score": 1.965742,
        "mom": 0.478928,
        "vol": 0.243637,
        "nombre": "Intuit"
@@ -2906,9 +2906,9 @@
       {
        "senal": "GOOG",
        "pos": 23,
-       "score": 1.823656,
+       "score": 1.823652,
        "mom": 0.509298,
-       "vol": 0.279273,
+       "vol": 0.279274,
        "nombre": "Alphabet"
       },
       {
@@ -2946,7 +2946,7 @@
       {
        "senal": "IBM",
        "pos": 28,
-       "score": 1.069334,
+       "score": 1.069332,
        "mom": 0.181311,
        "vol": 0.169555,
        "nombre": "IBM"
@@ -2962,7 +2962,7 @@
       {
        "senal": "CSCO",
        "pos": 30,
-       "score": 0.190396,
+       "score": 0.190398,
        "mom": 0.046662,
        "vol": 0.245078,
        "nombre": "Cisco"
@@ -2970,7 +2970,7 @@
       {
        "senal": "VNQ",
        "pos": 31,
-       "score": 0.097474,
+       "score": 0.097473,
        "mom": 0.021988,
        "vol": 0.225578,
        "nombre": "Inmobiliario"
@@ -2980,7 +2980,7 @@
        "pos": 32,
        "score": 0.072756,
        "mom": 0.020839,
-       "vol": 0.28642,
+       "vol": 0.286421,
        "nombre": "Valero Energy"
       },
       {
@@ -2988,7 +2988,7 @@
        "pos": 33,
        "score": -0.033409,
        "mom": -0.007069,
-       "vol": 0.211583,
+       "vol": 0.211582,
        "nombre": "Energía"
       },
       {
@@ -3010,9 +3010,9 @@
       {
        "senal": "BAC",
        "pos": 36,
-       "score": -0.192627,
+       "score": -0.192626,
        "mom": -0.050744,
-       "vol": 0.263434,
+       "vol": 0.263435,
        "nombre": "Bank of America"
       },
       {
@@ -3042,15 +3042,15 @@
       {
        "senal": "VRT",
        "pos": 1,
-       "score": 5.249851,
-       "mom": 2.379508,
+       "score": 5.249847,
+       "mom": 2.379509,
        "vol": 0.453253,
        "nombre": "Vertiv"
       },
       {
        "senal": "META",
        "pos": 2,
-       "score": 5.086659,
+       "score": 5.086654,
        "mom": 1.376049,
        "vol": 0.270521,
        "nombre": "Meta Platforms"
@@ -3058,8 +3058,8 @@
       {
        "senal": "NVDA",
        "pos": 3,
-       "score": 4.588199,
-       "mom": 1.535905,
+       "score": 4.588196,
+       "mom": 1.535904,
        "vol": 0.334751,
        "nombre": "Nvidia"
       },
@@ -3082,7 +3082,7 @@
       {
        "senal": "DELL",
        "pos": 6,
-       "score": 3.44349,
+       "score": 3.443501,
        "mom": 0.923625,
        "vol": 0.268223,
        "nombre": "Dell Technologies"
@@ -3090,7 +3090,7 @@
       {
        "senal": "AVGO",
        "pos": 7,
-       "score": 2.852552,
+       "score": 2.852554,
        "mom": 0.951514,
        "vol": 0.333566,
        "nombre": "Broadcom"
@@ -3098,25 +3098,25 @@
       {
        "senal": "MSFT",
        "pos": 8,
-       "score": 2.594951,
+       "score": 2.594955,
        "mom": 0.530908,
-       "vol": 0.204593,
+       "vol": 0.204592,
        "nombre": "Microsoft"
       },
       {
        "senal": "QQQ",
        "pos": 9,
-       "score": 2.565723,
+       "score": 2.565729,
        "mom": 0.399598,
-       "vol": 0.155745,
+       "vol": 0.155744,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "RELX",
        "pos": 10,
-       "score": 2.510339,
+       "score": 2.51032,
        "mom": 0.363042,
-       "vol": 0.144619,
+       "vol": 0.14462,
        "nombre": "RELX"
       },
       {
@@ -3138,9 +3138,9 @@
       {
        "senal": "LLY",
        "pos": 13,
-       "score": 2.283554,
+       "score": 2.283564,
        "mom": 0.710503,
-       "vol": 0.311139,
+       "vol": 0.311138,
        "nombre": "Eli Lilly"
       },
       {
@@ -3154,8 +3154,8 @@
       {
        "senal": "LOGI",
        "pos": 15,
-       "score": 2.161044,
-       "mom": 0.655937,
+       "score": 2.161045,
+       "mom": 0.655938,
        "vol": 0.303528,
        "nombre": "Logitech"
       },
@@ -3170,17 +3170,17 @@
       {
        "senal": "INTU",
        "pos": 17,
-       "score": 2.035979,
-       "mom": 0.486547,
-       "vol": 0.238974,
+       "score": 2.035974,
+       "mom": 0.486546,
+       "vol": 0.238975,
        "nombre": "Intuit"
       },
       {
        "senal": "CRM",
        "pos": 18,
-       "score": 1.994056,
-       "mom": 0.566589,
-       "vol": 0.284139,
+       "score": 1.994054,
+       "mom": 0.56659,
+       "vol": 0.28414,
        "nombre": "Salesforce"
       },
       {
@@ -3202,15 +3202,15 @@
       {
        "senal": "IBM",
        "pos": 21,
-       "score": 1.802788,
-       "mom": 0.274199,
+       "score": 1.802783,
+       "mom": 0.274198,
        "vol": 0.152097,
        "nombre": "IBM"
       },
       {
        "senal": "SAP",
        "pos": 22,
-       "score": 1.636577,
+       "score": 1.63658,
        "mom": 0.325907,
        "vol": 0.199139,
        "nombre": "SAP"
@@ -3226,7 +3226,7 @@
       {
        "senal": "GOOG",
        "pos": 24,
-       "score": 1.391983,
+       "score": 1.391981,
        "mom": 0.411134,
        "vol": 0.295359,
        "nombre": "Alphabet"
@@ -3282,7 +3282,7 @@
       {
        "senal": "CSCO",
        "pos": 31,
-       "score": 0.258355,
+       "score": 0.258356,
        "mom": 0.061349,
        "vol": 0.23746,
        "nombre": "Cisco"
@@ -3290,23 +3290,23 @@
       {
        "senal": "VNQ",
        "pos": 32,
-       "score": 0.055977,
-       "mom": 0.013127,
-       "vol": 0.234516,
+       "score": 0.055978,
+       "mom": 0.013128,
+       "vol": 0.234515,
        "nombre": "Inmobiliario"
       },
       {
        "senal": "XLP",
        "pos": 33,
-       "score": 0.021375,
-       "mom": 0.002713,
-       "vol": 0.126917,
+       "score": 0.021371,
+       "mom": 0.002712,
+       "vol": 0.126918,
        "nombre": "Consumo básico"
       },
       {
        "senal": "BAC",
        "pos": 34,
-       "score": -0.073467,
+       "score": -0.073469,
        "mom": -0.021467,
        "vol": 0.292193,
        "nombre": "Bank of America"
@@ -3314,16 +3314,16 @@
       {
        "senal": "VLO",
        "pos": 35,
-       "score": -0.158386,
-       "mom": -0.040942,
+       "score": -0.158384,
+       "mom": -0.040941,
        "vol": 0.258493,
        "nombre": "Valero Energy"
       },
       {
        "senal": "XLE",
        "pos": 36,
-       "score": -0.162133,
-       "mom": -0.033485,
+       "score": -0.162131,
+       "mom": -0.033484,
        "vol": 0.206526,
        "nombre": "Energía"
       },
@@ -3370,9 +3370,9 @@
       {
        "senal": "META",
        "pos": 3,
-       "score": 5.401318,
+       "score": 5.401303,
        "mom": 1.230136,
-       "vol": 0.227747,
+       "vol": 0.227748,
        "nombre": "Meta Platforms"
       },
       {
@@ -3394,15 +3394,15 @@
       {
        "senal": "LLY",
        "pos": 6,
-       "score": 4.017465,
-       "mom": 1.088155,
-       "vol": 0.270856,
+       "score": 4.01748,
+       "mom": 1.088154,
+       "vol": 0.270855,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "DELL",
        "pos": 7,
-       "score": 3.533411,
+       "score": 3.533415,
        "mom": 1.092334,
        "vol": 0.309144,
        "nombre": "Dell Technologies"
@@ -3410,7 +3410,7 @@
       {
        "senal": "MSFT",
        "pos": 8,
-       "score": 3.531092,
+       "score": 3.531088,
        "mom": 0.604134,
        "vol": 0.17109,
        "nombre": "Microsoft"
@@ -3434,7 +3434,7 @@
       {
        "senal": "AVGO",
        "pos": 11,
-       "score": 3.022239,
+       "score": 3.022241,
        "mom": 1.030753,
        "vol": 0.341056,
        "nombre": "Broadcom"
@@ -3458,15 +3458,15 @@
       {
        "senal": "RELX",
        "pos": 14,
-       "score": 2.620965,
-       "mom": 0.393912,
+       "score": 2.620963,
+       "mom": 0.393913,
        "vol": 0.150293,
        "nombre": "RELX"
       },
       {
        "senal": "INTU",
        "pos": 15,
-       "score": 2.590583,
+       "score": 2.590582,
        "mom": 0.560999,
        "vol": 0.216553,
        "nombre": "Intuit"
@@ -3474,15 +3474,15 @@
       {
        "senal": "CRM",
        "pos": 16,
-       "score": 2.487349,
+       "score": 2.487346,
        "mom": 0.718049,
-       "vol": 0.28868,
+       "vol": 0.288681,
        "nombre": "Salesforce"
       },
       {
        "senal": "SAP",
        "pos": 17,
-       "score": 2.445802,
+       "score": 2.445798,
        "mom": 0.546103,
        "vol": 0.223282,
        "nombre": "SAP"
@@ -3514,7 +3514,7 @@
       {
        "senal": "GOOG",
        "pos": 21,
-       "score": 2.222151,
+       "score": 2.222149,
        "mom": 0.570321,
        "vol": 0.256653,
        "nombre": "Alphabet"
@@ -3522,7 +3522,7 @@
       {
        "senal": "IBM",
        "pos": 22,
-       "score": 2.031909,
+       "score": 2.03191,
        "mom": 0.472871,
        "vol": 0.232723,
        "nombre": "IBM"
@@ -3554,7 +3554,7 @@
       {
        "senal": "XLV",
        "pos": 26,
-       "score": 1.16886,
+       "score": 1.168856,
        "mom": 0.122311,
        "vol": 0.104641,
        "nombre": "Salud"
@@ -3562,7 +3562,7 @@
       {
        "senal": "ORCL",
        "pos": 27,
-       "score": 0.915139,
+       "score": 0.915137,
        "mom": 0.297609,
        "vol": 0.325207,
        "nombre": "Oracle"
@@ -3586,17 +3586,17 @@
       {
        "senal": "XLP",
        "pos": 30,
-       "score": 0.349998,
+       "score": 0.349992,
        "mom": 0.039201,
-       "vol": 0.112003,
+       "vol": 0.112004,
        "nombre": "Consumo básico"
       },
       {
        "senal": "VLO",
        "pos": 31,
-       "score": 0.348604,
+       "score": 0.348605,
        "mom": 0.089604,
-       "vol": 0.257037,
+       "vol": 0.257036,
        "nombre": "Valero Energy"
       },
       {
@@ -3604,7 +3604,7 @@
        "pos": 32,
        "score": 0.273454,
        "mom": 0.067895,
-       "vol": 0.248285,
+       "vol": 0.248286,
        "nombre": "Cisco"
       },
       {
@@ -3612,7 +3612,7 @@
        "pos": 33,
        "score": 0.173548,
        "mom": 0.033253,
-       "vol": 0.191607,
+       "vol": 0.191606,
        "nombre": "Energía"
       },
       {
@@ -3620,15 +3620,15 @@
        "pos": 34,
        "score": 0.100276,
        "mom": 0.021796,
-       "vol": 0.217359,
+       "vol": 0.217358,
        "nombre": "Inmobiliario"
       },
       {
        "senal": "BAC",
        "pos": 35,
-       "score": 0.084292,
-       "mom": 0.022418,
-       "vol": 0.265961,
+       "score": 0.084293,
+       "mom": 0.022419,
+       "vol": 0.26596,
        "nombre": "Bank of America"
       },
       {
@@ -3666,8 +3666,8 @@
       {
        "senal": "VRT",
        "pos": 1,
-       "score": 8.663512,
-       "mom": 3.727985,
+       "score": 8.663516,
+       "mom": 3.727986,
        "vol": 0.430309,
        "nombre": "Vertiv"
       },
@@ -3682,17 +3682,17 @@
       {
        "senal": "LLY",
        "pos": 3,
-       "score": 4.779652,
+       "score": 4.779674,
        "mom": 1.213002,
-       "vol": 0.253785,
+       "vol": 0.253783,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "NVDA",
        "pos": 4,
-       "score": 3.977689,
+       "score": 3.977688,
        "mom": 1.848891,
-       "vol": 0.464815,
+       "vol": 0.464816,
        "nombre": "Nvidia"
       },
       {
@@ -3706,9 +3706,9 @@
       {
        "senal": "DELL",
        "pos": 6,
-       "score": 3.717661,
+       "score": 3.717664,
        "mom": 1.415279,
-       "vol": 0.380691,
+       "vol": 0.38069,
        "nombre": "Dell Technologies"
       },
       {
@@ -3730,9 +3730,9 @@
       {
        "senal": "META",
        "pos": 9,
-       "score": 2.767354,
+       "score": 2.767351,
        "mom": 1.315042,
-       "vol": 0.475198,
+       "vol": 0.475199,
        "nombre": "Meta Platforms"
       },
       {
@@ -3754,7 +3754,7 @@
       {
        "senal": "MSFT",
        "pos": 12,
-       "score": 2.613049,
+       "score": 2.613045,
        "mom": 0.446531,
        "vol": 0.170885,
        "nombre": "Microsoft"
@@ -3762,7 +3762,7 @@
       {
        "senal": "QQQ",
        "pos": 13,
-       "score": 2.555323,
+       "score": 2.555322,
        "mom": 0.375222,
        "vol": 0.146839,
        "nombre": "Nasdaq-100"
@@ -3786,9 +3786,9 @@
       {
        "senal": "INTU",
        "pos": 16,
-       "score": 2.329215,
+       "score": 2.329221,
        "mom": 0.496942,
-       "vol": 0.213352,
+       "vol": 0.213351,
        "nombre": "Intuit"
       },
       {
@@ -3802,7 +3802,7 @@
       {
        "senal": "SAP",
        "pos": 18,
-       "score": 2.099388,
+       "score": 2.099385,
        "mom": 0.509229,
        "vol": 0.242561,
        "nombre": "SAP"
@@ -3810,17 +3810,17 @@
       {
        "senal": "RELX",
        "pos": 19,
-       "score": 2.071865,
-       "mom": 0.382423,
+       "score": 2.071863,
+       "mom": 0.382422,
        "vol": 0.184579,
        "nombre": "RELX"
       },
       {
        "senal": "IBM",
        "pos": 20,
-       "score": 1.89076,
+       "score": 1.890762,
        "mom": 0.47694,
-       "vol": 0.252248,
+       "vol": 0.252247,
        "nombre": "IBM"
       },
       {
@@ -3834,8 +3834,8 @@
       {
        "senal": "CRM",
        "pos": 22,
-       "score": 1.791232,
-       "mom": 0.545801,
+       "score": 1.791229,
+       "mom": 0.5458,
        "vol": 0.304707,
        "nombre": "Salesforce"
       },
@@ -3858,23 +3858,23 @@
       {
        "senal": "XLV",
        "pos": 25,
-       "score": 1.323796,
-       "mom": 0.132909,
-       "vol": 0.1004,
+       "score": 1.323799,
+       "mom": 0.132908,
+       "vol": 0.100399,
        "nombre": "Salud"
       },
       {
        "senal": "GOOG",
        "pos": 26,
        "score": 1.245195,
-       "mom": 0.344038,
+       "mom": 0.344039,
        "vol": 0.276293,
        "nombre": "Alphabet"
       },
       {
        "senal": "BAC",
        "pos": 27,
-       "score": 1.040382,
+       "score": 1.040383,
        "mom": 0.245265,
        "vol": 0.235745,
        "nombre": "Bank of America"
@@ -3898,15 +3898,15 @@
       {
        "senal": "XLE",
        "pos": 30,
-       "score": 0.373488,
-       "mom": 0.067014,
+       "score": 0.373489,
+       "mom": 0.067015,
        "vol": 0.179428,
        "nombre": "Energía"
       },
       {
        "senal": "VNQ",
        "pos": 31,
-       "score": 0.342872,
+       "score": 0.342875,
        "mom": 0.06497,
        "vol": 0.189486,
        "nombre": "Inmobiliario"
@@ -3922,7 +3922,7 @@
       {
        "senal": "VLO",
        "pos": 33,
-       "score": 0.17707,
+       "score": 0.177072,
        "mom": 0.047127,
        "vol": 0.266149,
        "nombre": "Valero Energy"
@@ -3930,9 +3930,9 @@
       {
        "senal": "XLP",
        "pos": 34,
-       "score": 0.156251,
+       "score": 0.156248,
        "mom": 0.01805,
-       "vol": 0.115522,
+       "vol": 0.115523,
        "nombre": "Consumo básico"
       },
       {
@@ -3946,9 +3946,9 @@
       {
        "senal": "CSCO",
        "pos": 36,
-       "score": -0.31479,
+       "score": -0.314791,
        "mom": -0.046627,
-       "vol": 0.148119,
+       "vol": 0.14812,
        "nombre": "Cisco"
       },
       {
@@ -3962,7 +3962,7 @@
       {
        "senal": "BABA",
        "pos": 38,
-       "score": -0.747182,
+       "score": -0.747183,
        "mom": -0.265755,
        "vol": 0.355676,
        "nombre": "Alibaba"
@@ -3978,7 +3978,7 @@
       {
        "senal": "VRT",
        "pos": 1,
-       "score": 9.777843,
+       "score": 9.777853,
        "mom": 4.478741,
        "vol": 0.45805,
        "nombre": "Vertiv"
@@ -4002,16 +4002,16 @@
       {
        "senal": "NVDA",
        "pos": 4,
-       "score": 4.456854,
+       "score": 4.456852,
        "mom": 2.257234,
-       "vol": 0.506463,
+       "vol": 0.506464,
        "nombre": "Nvidia"
       },
       {
        "senal": "LLY",
        "pos": 5,
-       "score": 3.786976,
-       "mom": 0.981692,
+       "score": 3.786982,
+       "mom": 0.981691,
        "vol": 0.259228,
        "nombre": "Eli Lilly"
       },
@@ -4026,7 +4026,7 @@
       {
        "senal": "AVGO",
        "pos": 7,
-       "score": 2.972288,
+       "score": 2.972286,
        "mom": 1.157415,
        "vol": 0.389402,
        "nombre": "Broadcom"
@@ -4058,9 +4058,9 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 2.453167,
+       "score": 2.453163,
        "mom": 0.385717,
-       "vol": 0.157232,
+       "vol": 0.157233,
        "nombre": "Nasdaq-100"
       },
       {
@@ -4090,39 +4090,39 @@
       {
        "senal": "IBM",
        "pos": 15,
-       "score": 2.109688,
+       "score": 2.109692,
        "mom": 0.580706,
-       "vol": 0.275257,
+       "vol": 0.275256,
        "nombre": "IBM"
       },
       {
        "senal": "META",
        "pos": 16,
-       "score": 2.076567,
+       "score": 2.076565,
        "mom": 1.0227,
-       "vol": 0.492495,
+       "vol": 0.492496,
        "nombre": "Meta Platforms"
       },
       {
        "senal": "VLO",
        "pos": 17,
-       "score": 2.021812,
+       "score": 2.021816,
        "mom": 0.538188,
-       "vol": 0.266191,
+       "vol": 0.26619,
        "nombre": "Valero Energy"
       },
       {
        "senal": "CRM",
        "pos": 18,
-       "score": 1.999556,
+       "score": 1.999554,
        "mom": 0.520257,
-       "vol": 0.260186,
+       "vol": 0.260187,
        "nombre": "Salesforce"
       },
       {
        "senal": "MSFT",
        "pos": 19,
-       "score": 1.99006,
+       "score": 1.990058,
        "mom": 0.380502,
        "vol": 0.191201,
        "nombre": "Microsoft"
@@ -4130,7 +4130,7 @@
       {
        "senal": "INTU",
        "pos": 20,
-       "score": 1.984428,
+       "score": 1.984429,
        "mom": 0.471431,
        "vol": 0.237565,
        "nombre": "Intuit"
@@ -4146,7 +4146,7 @@
       {
        "senal": "SAP",
        "pos": 22,
-       "score": 1.874222,
+       "score": 1.874219,
        "mom": 0.46575,
        "vol": 0.248503,
        "nombre": "SAP"
@@ -4154,7 +4154,7 @@
       {
        "senal": "RELX",
        "pos": 23,
-       "score": 1.78472,
+       "score": 1.784722,
        "mom": 0.316219,
        "vol": 0.177181,
        "nombre": "RELX"
@@ -4162,7 +4162,7 @@
       {
        "senal": "BAC",
        "pos": 24,
-       "score": 1.688206,
+       "score": 1.688201,
        "mom": 0.336147,
        "vol": 0.199115,
        "nombre": "Bank of America"
@@ -4186,7 +4186,7 @@
       {
        "senal": "XLV",
        "pos": 27,
-       "score": 1.387706,
+       "score": 1.38771,
        "mom": 0.124494,
        "vol": 0.089712,
        "nombre": "Salud"
@@ -4194,7 +4194,7 @@
       {
        "senal": "ORCL",
        "pos": 28,
-       "score": 1.089587,
+       "score": 1.089585,
        "mom": 0.340818,
        "vol": 0.312796,
        "nombre": "Oracle"
@@ -4218,7 +4218,7 @@
       {
        "senal": "XLE",
        "pos": 31,
-       "score": 0.914604,
+       "score": 0.914603,
        "mom": 0.147055,
        "vol": 0.160785,
        "nombre": "Energía"
@@ -4234,17 +4234,17 @@
       {
        "senal": "CSCO",
        "pos": 33,
-       "score": 0.536149,
-       "mom": 0.080334,
+       "score": 0.536151,
+       "mom": 0.080335,
        "vol": 0.149836,
        "nombre": "Cisco"
       },
       {
        "senal": "VNQ",
        "pos": 34,
-       "score": 0.488115,
+       "score": 0.488113,
        "mom": 0.082359,
-       "vol": 0.168728,
+       "vol": 0.168729,
        "nombre": "Inmobiliario"
       },
       {
@@ -4252,7 +4252,7 @@
        "pos": 35,
        "score": 0.15486,
        "mom": 0.014775,
-       "vol": 0.095406,
+       "vol": 0.095407,
        "nombre": "Consumo básico"
       },
       {
@@ -4299,14 +4299,14 @@
        "senal": "VRT",
        "pos": 2,
        "score": 7.07141,
-       "mom": 3.822951,
-       "vol": 0.540621,
+       "mom": 3.822949,
+       "vol": 0.54062,
        "nombre": "Vertiv"
       },
       {
        "senal": "LLY",
        "pos": 3,
-       "score": 2.831888,
+       "score": 2.831895,
        "mom": 0.829263,
        "vol": 0.29283,
        "nombre": "Eli Lilly"
@@ -4322,8 +4322,8 @@
       {
        "senal": "NVDA",
        "pos": 5,
-       "score": 2.210966,
-       "mom": 1.284446,
+       "score": 2.210965,
+       "mom": 1.284445,
        "vol": 0.580943,
        "nombre": "Nvidia"
       },
@@ -4338,7 +4338,7 @@
       {
        "senal": "INTU",
        "pos": 7,
-       "score": 2.061866,
+       "score": 2.061867,
        "mom": 0.502239,
        "vol": 0.243585,
        "nombre": "Intuit"
@@ -4346,7 +4346,7 @@
       {
        "senal": "VLO",
        "pos": 8,
-       "score": 1.971802,
+       "score": 1.971801,
        "mom": 0.529229,
        "vol": 0.268399,
        "nombre": "Valero Energy"
@@ -4370,7 +4370,7 @@
       {
        "senal": "XLE",
        "pos": 11,
-       "score": 1.734853,
+       "score": 1.734855,
        "mom": 0.262935,
        "vol": 0.15156,
        "nombre": "Energía"
@@ -4378,15 +4378,15 @@
       {
        "senal": "BAC",
        "pos": 12,
-       "score": 1.708505,
+       "score": 1.708502,
        "mom": 0.374002,
-       "vol": 0.218906,
+       "vol": 0.218907,
        "nombre": "Bank of America"
       },
       {
        "senal": "SAP",
        "pos": 13,
-       "score": 1.613284,
+       "score": 1.613283,
        "mom": 0.389221,
        "vol": 0.24126,
        "nombre": "SAP"
@@ -4402,23 +4402,23 @@
       {
        "senal": "AVGO",
        "pos": 15,
-       "score": 1.56349,
-       "mom": 0.64115,
+       "score": 1.563489,
+       "mom": 0.641149,
        "vol": 0.410076,
        "nombre": "Broadcom"
       },
       {
        "senal": "QQQ",
        "pos": 16,
-       "score": 1.333909,
-       "mom": 0.228275,
+       "score": 1.333907,
+       "mom": 0.228274,
        "vol": 0.171132,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "IBM",
        "pos": 17,
-       "score": 1.318655,
+       "score": 1.318657,
        "mom": 0.334235,
        "vol": 0.253466,
        "nombre": "IBM"
@@ -4466,9 +4466,9 @@
       {
        "senal": "MSFT",
        "pos": 23,
-       "score": 0.891821,
+       "score": 0.891819,
        "mom": 0.192695,
-       "vol": 0.216069,
+       "vol": 0.21607,
        "nombre": "Microsoft"
       },
       {
@@ -4482,7 +4482,7 @@
       {
        "senal": "LOGI",
        "pos": 25,
-       "score": 0.842387,
+       "score": 0.842386,
        "mom": 0.248543,
        "vol": 0.295047,
        "nombre": "Logitech"
@@ -4490,9 +4490,9 @@
       {
        "senal": "XLP",
        "pos": 26,
-       "score": 0.733027,
+       "score": 0.733021,
        "mom": 0.069204,
-       "vol": 0.094409,
+       "vol": 0.09441,
        "nombre": "Consumo básico"
       },
       {
@@ -4546,15 +4546,15 @@
       {
        "senal": "ORCL",
        "pos": 33,
-       "score": 0.280778,
+       "score": 0.280779,
        "mom": 0.089126,
-       "vol": 0.317424,
+       "vol": 0.317423,
        "nombre": "Oracle"
       },
       {
        "senal": "VNQ",
        "pos": 34,
-       "score": 0.203297,
+       "score": 0.203295,
        "mom": 0.037476,
        "vol": 0.184344,
        "nombre": "Inmobiliario"
@@ -4562,7 +4562,7 @@
       {
        "senal": "CSCO",
        "pos": 35,
-       "score": -0.144231,
+       "score": -0.144232,
        "mom": -0.024729,
        "vol": 0.171456,
        "nombre": "Cisco"
@@ -4602,8 +4602,8 @@
       {
        "senal": "VRT",
        "pos": 1,
-       "score": 5.478441,
-       "mom": 2.962754,
+       "score": 5.478449,
+       "mom": 2.962755,
        "vol": 0.540802,
        "nombre": "Vertiv"
       },
@@ -4618,7 +4618,7 @@
       {
        "senal": "NVDA",
        "pos": 3,
-       "score": 3.047693,
+       "score": 3.047694,
        "mom": 1.592237,
        "vol": 0.52244,
        "nombre": "Nvidia"
@@ -4652,7 +4652,7 @@
        "pos": 7,
        "score": 2.232346,
        "mom": 0.340903,
-       "vol": 0.15271,
+       "vol": 0.152711,
        "nombre": "RELX"
       },
       {
@@ -4666,16 +4666,16 @@
       {
        "senal": "BAC",
        "pos": 9,
-       "score": 2.010121,
-       "mom": 0.426679,
+       "score": 2.01012,
+       "mom": 0.426678,
        "vol": 0.212265,
        "nombre": "Bank of America"
       },
       {
        "senal": "DELL",
        "pos": 10,
-       "score": 1.845634,
-       "mom": 1.633664,
+       "score": 1.845635,
+       "mom": 1.633665,
        "vol": 0.885151,
        "nombre": "Dell Technologies"
       },
@@ -4698,15 +4698,15 @@
       {
        "senal": "GOOG",
        "pos": 13,
-       "score": 1.466556,
-       "mom": 0.438043,
-       "vol": 0.298688,
+       "score": 1.466558,
+       "mom": 0.438042,
+       "vol": 0.298687,
        "nombre": "Alphabet"
       },
       {
        "senal": "QQQ",
        "pos": 14,
-       "score": 1.456656,
+       "score": 1.456658,
        "mom": 0.226518,
        "vol": 0.155505,
        "nombre": "Nasdaq-100"
@@ -4730,7 +4730,7 @@
       {
        "senal": "AVGO",
        "pos": 17,
-       "score": 1.335934,
+       "score": 1.335936,
        "mom": 0.553605,
        "vol": 0.414395,
        "nombre": "Broadcom"
@@ -4738,7 +4738,7 @@
       {
        "senal": "VLO",
        "pos": 18,
-       "score": 1.316085,
+       "score": 1.316083,
        "mom": 0.381133,
        "vol": 0.289596,
        "nombre": "Valero Energy"
@@ -4754,7 +4754,7 @@
       {
        "senal": "IBM",
        "pos": 20,
-       "score": 1.254296,
+       "score": 1.254297,
        "mom": 0.299978,
        "vol": 0.23916,
        "nombre": "IBM"
@@ -4770,8 +4770,8 @@
       {
        "senal": "MSFT",
        "pos": 22,
-       "score": 1.100155,
-       "mom": 0.228571,
+       "score": 1.100154,
+       "mom": 0.22857,
        "vol": 0.207762,
        "nombre": "Microsoft"
       },
@@ -4786,9 +4786,9 @@
       {
        "senal": "XLV",
        "pos": 24,
-       "score": 0.903306,
+       "score": 0.903298,
        "mom": 0.0959,
-       "vol": 0.106166,
+       "vol": 0.106167,
        "nombre": "Salud"
       },
       {
@@ -4810,8 +4810,8 @@
       {
        "senal": "XLP",
        "pos": 27,
-       "score": 0.672348,
-       "mom": 0.065552,
+       "score": 0.672351,
+       "mom": 0.065553,
        "vol": 0.097497,
        "nombre": "Consumo básico"
       },
@@ -4850,9 +4850,9 @@
       {
        "senal": "VNQ",
        "pos": 32,
-       "score": 0.150416,
+       "score": 0.150415,
        "mom": 0.02697,
-       "vol": 0.179302,
+       "vol": 0.179301,
        "nombre": "Inmobiliario"
       },
       {
@@ -4868,14 +4868,14 @@
        "pos": 34,
        "score": -0.130256,
        "mom": -0.047473,
-       "vol": 0.364461,
+       "vol": 0.364462,
        "nombre": "Alibaba"
       },
       {
        "senal": "CSCO",
        "pos": 35,
-       "score": -0.444434,
-       "mom": -0.073314,
+       "score": -0.444432,
+       "mom": -0.073313,
        "vol": 0.16496,
        "nombre": "Cisco"
       },
@@ -4914,7 +4914,7 @@
       {
        "senal": "LLY",
        "pos": 1,
-       "score": 4.03509,
+       "score": 4.035089,
        "mom": 1.006694,
        "vol": 0.249485,
        "nombre": "Eli Lilly"
@@ -4930,9 +4930,9 @@
       {
        "senal": "VRT",
        "pos": 3,
-       "score": 3.867126,
+       "score": 3.867131,
        "mom": 2.332214,
-       "vol": 0.603087,
+       "vol": 0.603086,
        "nombre": "Vertiv"
       },
       {
@@ -4946,7 +4946,7 @@
       {
        "senal": "NVDA",
        "pos": 5,
-       "score": 3.059404,
+       "score": 3.059405,
        "mom": 1.644546,
        "vol": 0.537538,
        "nombre": "Nvidia"
@@ -4962,8 +4962,8 @@
       {
        "senal": "RELX",
        "pos": 7,
-       "score": 2.375352,
-       "mom": 0.389906,
+       "score": 2.375351,
+       "mom": 0.389905,
        "vol": 0.164146,
        "nombre": "RELX"
       },
@@ -4978,7 +4978,7 @@
       {
        "senal": "SAP",
        "pos": 9,
-       "score": 1.879634,
+       "score": 1.879635,
        "mom": 0.497919,
        "vol": 0.264902,
        "nombre": "SAP"
@@ -4986,7 +4986,7 @@
       {
        "senal": "MSFT",
        "pos": 10,
-       "score": 1.80368,
+       "score": 1.803682,
        "mom": 0.340933,
        "vol": 0.189021,
        "nombre": "Microsoft"
@@ -4994,7 +4994,7 @@
       {
        "senal": "AVGO",
        "pos": 11,
-       "score": 1.788978,
+       "score": 1.78898,
        "mom": 0.818032,
        "vol": 0.457262,
        "nombre": "Broadcom"
@@ -5002,15 +5002,15 @@
       {
        "senal": "META",
        "pos": 12,
-       "score": 1.771834,
-       "mom": 0.585863,
-       "vol": 0.330654,
+       "score": 1.771837,
+       "mom": 0.585864,
+       "vol": 0.330653,
        "nombre": "Meta Platforms"
       },
       {
        "senal": "QQQ",
        "pos": 13,
-       "score": 1.730422,
+       "score": 1.730421,
        "mom": 0.257341,
        "vol": 0.148716,
        "nombre": "Nasdaq-100"
@@ -5042,16 +5042,16 @@
       {
        "senal": "GOOG",
        "pos": 17,
-       "score": 1.348818,
-       "mom": 0.379527,
+       "score": 1.348816,
+       "mom": 0.379526,
        "vol": 0.281377,
        "nombre": "Alphabet"
       },
       {
        "senal": "BAC",
        "pos": 18,
-       "score": 1.33082,
-       "mom": 0.279807,
+       "score": 1.330819,
+       "mom": 0.279806,
        "vol": 0.210251,
        "nombre": "Bank of America"
       },
@@ -5066,7 +5066,7 @@
       {
        "senal": "IBM",
        "pos": 20,
-       "score": 1.13992,
+       "score": 1.139916,
        "mom": 0.250587,
        "vol": 0.219829,
        "nombre": "IBM"
@@ -5074,9 +5074,9 @@
       {
        "senal": "XLV",
        "pos": 21,
-       "score": 1.037774,
-       "mom": 0.104078,
-       "vol": 0.100289,
+       "score": 1.037769,
+       "mom": 0.104077,
+       "vol": 0.10029,
        "nombre": "Salud"
       },
       {
@@ -5098,17 +5098,17 @@
       {
        "senal": "INTU",
        "pos": 24,
-       "score": 0.939112,
+       "score": 0.939114,
        "mom": 0.290341,
-       "vol": 0.309166,
+       "vol": 0.309165,
        "nombre": "Intuit"
       },
       {
        "senal": "VLO",
        "pos": 25,
-       "score": 0.919887,
+       "score": 0.919886,
        "mom": 0.253705,
-       "vol": 0.2758,
+       "vol": 0.275801,
        "nombre": "Valero Energy"
       },
       {
@@ -5122,9 +5122,9 @@
       {
        "senal": "ORCL",
        "pos": 27,
-       "score": 0.62554,
+       "score": 0.625539,
        "mom": 0.217478,
-       "vol": 0.347664,
+       "vol": 0.347665,
        "nombre": "Oracle"
       },
       {
@@ -5146,7 +5146,7 @@
       {
        "senal": "XLE",
        "pos": 30,
-       "score": 0.462744,
+       "score": 0.462745,
        "mom": 0.076866,
        "vol": 0.166109,
        "nombre": "Energía"
@@ -5156,7 +5156,7 @@
        "pos": 31,
        "score": 0.410491,
        "mom": 0.040874,
-       "vol": 0.099573,
+       "vol": 0.099574,
        "nombre": "Consumo básico"
       },
       {
@@ -5170,7 +5170,7 @@
       {
        "senal": "VNQ",
        "pos": 33,
-       "score": 0.151522,
+       "score": 0.151523,
        "mom": 0.025371,
        "vol": 0.167438,
        "nombre": "Inmobiliario"
@@ -5179,7 +5179,7 @@
        "senal": "CSCO",
        "pos": 34,
        "score": -0.374123,
-       "mom": -0.065729,
+       "mom": -0.065728,
        "vol": 0.175687,
        "nombre": "Cisco"
       },
@@ -5210,7 +5210,7 @@
       {
        "senal": "BABA",
        "pos": 38,
-       "score": -0.752832,
+       "score": -0.752831,
        "mom": -0.270226,
        "vol": 0.358946,
        "nombre": "Alibaba"
@@ -5234,7 +5234,7 @@
       {
        "senal": "RELX",
        "pos": 2,
-       "score": 2.897947,
+       "score": 2.897951,
        "mom": 0.470653,
        "vol": 0.162409,
        "nombre": "RELX"
@@ -5242,7 +5242,7 @@
       {
        "senal": "NVDA",
        "pos": 3,
-       "score": 2.316811,
+       "score": 2.316812,
        "mom": 1.371696,
        "vol": 0.592062,
        "nombre": "Nvidia"
@@ -5250,7 +5250,7 @@
       {
        "senal": "IBM",
        "pos": 4,
-       "score": 2.09846,
+       "score": 2.098459,
        "mom": 0.348752,
        "vol": 0.166194,
        "nombre": "IBM"
@@ -5274,23 +5274,23 @@
       {
        "senal": "BAC",
        "pos": 7,
-       "score": 2.067839,
+       "score": 2.06784,
        "mom": 0.435885,
-       "vol": 0.210793,
+       "vol": 0.210792,
        "nombre": "Bank of America"
       },
       {
        "senal": "META",
        "pos": 8,
        "score": 1.907851,
-       "mom": 0.608049,
+       "mom": 0.60805,
        "vol": 0.318709,
        "nombre": "Meta Platforms"
       },
       {
        "senal": "SAP",
        "pos": 9,
-       "score": 1.861843,
+       "score": 1.861844,
        "mom": 0.533792,
        "vol": 0.286701,
        "nombre": "SAP"
@@ -5298,15 +5298,15 @@
       {
        "senal": "LLY",
        "pos": 10,
-       "score": 1.65772,
-       "mom": 0.45894,
+       "score": 1.657717,
+       "mom": 0.458939,
        "vol": 0.27685,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "DELL",
        "pos": 11,
-       "score": 1.610175,
+       "score": 1.610176,
        "mom": 1.05688,
        "vol": 0.656376,
        "nombre": "Dell Technologies"
@@ -5322,9 +5322,9 @@
       {
        "senal": "VRT",
        "pos": 13,
-       "score": 1.543471,
+       "score": 1.543472,
        "mom": 1.000297,
-       "vol": 0.648083,
+       "vol": 0.648082,
        "nombre": "Vertiv"
       },
       {
@@ -5346,15 +5346,15 @@
       {
        "senal": "QQQ",
        "pos": 16,
-       "score": 1.490807,
-       "mom": 0.254851,
+       "score": 1.490806,
+       "mom": 0.25485,
        "vol": 0.170948,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "MSFT",
        "pos": 17,
-       "score": 1.460689,
+       "score": 1.460691,
        "mom": 0.283658,
        "vol": 0.194195,
        "nombre": "Microsoft"
@@ -5370,8 +5370,8 @@
       {
        "senal": "AVGO",
        "pos": 19,
-       "score": 1.416665,
-       "mom": 0.771682,
+       "score": 1.416666,
+       "mom": 0.771681,
        "vol": 0.544717,
        "nombre": "Broadcom"
       },
@@ -5386,8 +5386,8 @@
       {
        "senal": "GOOG",
        "pos": 21,
-       "score": 1.212653,
-       "mom": 0.262083,
+       "score": 1.212652,
+       "mom": 0.262082,
        "vol": 0.216123,
        "nombre": "Alphabet"
       },
@@ -5402,15 +5402,15 @@
       {
        "senal": "VNQ",
        "pos": 23,
-       "score": 1.031941,
+       "score": 1.031945,
        "mom": 0.145471,
-       "vol": 0.140969,
+       "vol": 0.140968,
        "nombre": "Inmobiliario"
       },
       {
        "senal": "XLP",
        "pos": 24,
-       "score": 1.007303,
+       "score": 1.007298,
        "mom": 0.101619,
        "vol": 0.100882,
        "nombre": "Consumo básico"
@@ -5418,8 +5418,8 @@
       {
        "senal": "VLO",
        "pos": 25,
-       "score": 0.943214,
-       "mom": 0.273349,
+       "score": 0.943216,
+       "mom": 0.27335,
        "vol": 0.289806,
        "nombre": "Valero Energy"
       },
@@ -5450,9 +5450,9 @@
       {
        "senal": "INTU",
        "pos": 29,
-       "score": 0.644388,
+       "score": 0.644389,
        "mom": 0.202013,
-       "vol": 0.313497,
+       "vol": 0.313496,
        "nombre": "Intuit"
       },
       {
@@ -5562,8 +5562,8 @@
       {
        "senal": "NVDA",
        "pos": 4,
-       "score": 2.763853,
-       "mom": 1.744797,
+       "score": 2.763852,
+       "mom": 1.744796,
        "vol": 0.631291,
        "nombre": "Nvidia"
       },
@@ -5578,7 +5578,7 @@
       {
        "senal": "RELX",
        "pos": 6,
-       "score": 2.366426,
+       "score": 2.366425,
        "mom": 0.409583,
        "vol": 0.173081,
        "nombre": "RELX"
@@ -5594,7 +5594,7 @@
       {
        "senal": "XLP",
        "pos": 8,
-       "score": 2.226228,
+       "score": 2.22623,
        "mom": 0.226273,
        "vol": 0.10164,
        "nombre": "Consumo básico"
@@ -5602,7 +5602,7 @@
       {
        "senal": "META",
        "pos": 9,
-       "score": 2.155614,
+       "score": 2.155616,
        "mom": 0.740053,
        "vol": 0.343314,
        "nombre": "Meta Platforms"
@@ -5610,7 +5610,7 @@
       {
        "senal": "BAC",
        "pos": 10,
-       "score": 2.150167,
+       "score": 2.150168,
        "mom": 0.519948,
        "vol": 0.241817,
        "nombre": "Bank of America"
@@ -5626,7 +5626,7 @@
       {
        "senal": "VNQ",
        "pos": 12,
-       "score": 2.104242,
+       "score": 2.104244,
        "mom": 0.299678,
        "vol": 0.142416,
        "nombre": "Inmobiliario"
@@ -5634,7 +5634,7 @@
       {
        "senal": "XLV",
        "pos": 13,
-       "score": 2.034406,
+       "score": 2.034407,
        "mom": 0.235785,
        "vol": 0.115899,
        "nombre": "Salud"
@@ -5650,15 +5650,15 @@
       {
        "senal": "VRT",
        "pos": 15,
-       "score": 1.894639,
+       "score": 1.894641,
        "mom": 1.23459,
-       "vol": 0.651623,
+       "vol": 0.651622,
        "nombre": "Vertiv"
       },
       {
        "senal": "MSFT",
        "pos": 16,
-       "score": 1.704414,
+       "score": 1.704419,
        "mom": 0.331025,
        "vol": 0.194216,
        "nombre": "Microsoft"
@@ -5682,8 +5682,8 @@
       {
        "senal": "QQQ",
        "pos": 19,
-       "score": 1.57971,
-       "mom": 0.3366,
+       "score": 1.579708,
+       "mom": 0.336599,
        "vol": 0.213077,
        "nombre": "Nasdaq-100"
       },
@@ -5738,7 +5738,7 @@
       {
        "senal": "ORCL",
        "pos": 26,
-       "score": 1.000549,
+       "score": 1.000548,
        "mom": 0.352144,
        "vol": 0.351951,
        "nombre": "Oracle"
@@ -5754,15 +5754,15 @@
       {
        "senal": "INTU",
        "pos": 28,
-       "score": 0.84138,
-       "mom": 0.240987,
+       "score": 0.841379,
+       "mom": 0.240986,
        "vol": 0.286418,
        "nombre": "Intuit"
       },
       {
        "senal": "CRM",
        "pos": 29,
-       "score": 0.814298,
+       "score": 0.814299,
        "mom": 0.250737,
        "vol": 0.307918,
        "nombre": "Salesforce"
@@ -5794,7 +5794,7 @@
       {
        "senal": "XLE",
        "pos": 33,
-       "score": 0.191179,
+       "score": 0.191178,
        "mom": 0.036039,
        "vol": 0.188508,
        "nombre": "Energía"
@@ -5858,7 +5858,7 @@
       {
        "senal": "IBM",
        "pos": 2,
-       "score": 3.189251,
+       "score": 3.189252,
        "mom": 0.589176,
        "vol": 0.184738,
        "nombre": "IBM"
@@ -5874,8 +5874,8 @@
       {
        "senal": "NVDA",
        "pos": 4,
-       "score": 3.053445,
-       "mom": 1.978831,
+       "score": 3.053446,
+       "mom": 1.978832,
        "vol": 0.648065,
        "nombre": "Nvidia"
       },
@@ -5890,7 +5890,7 @@
       {
        "senal": "VNQ",
        "pos": 6,
-       "score": 2.82572,
+       "score": 2.825721,
        "mom": 0.392606,
        "vol": 0.13894,
        "nombre": "Inmobiliario"
@@ -5898,15 +5898,15 @@
       {
        "senal": "SAP",
        "pos": 7,
-       "score": 2.74658,
-       "mom": 0.731157,
+       "score": 2.746581,
+       "mom": 0.731156,
        "vol": 0.266206,
        "nombre": "SAP"
       },
       {
        "senal": "XLP",
        "pos": 8,
-       "score": 2.665517,
+       "score": 2.66553,
        "mom": 0.257471,
        "vol": 0.096593,
        "nombre": "Consumo básico"
@@ -5914,15 +5914,15 @@
       {
        "senal": "META",
        "pos": 9,
-       "score": 2.625292,
+       "score": 2.625289,
        "mom": 0.905811,
-       "vol": 0.345032,
+       "vol": 0.345033,
        "nombre": "Meta Platforms"
       },
       {
        "senal": "VRT",
        "pos": 10,
-       "score": 2.388555,
+       "score": 2.388557,
        "mom": 1.537167,
        "vol": 0.643555,
        "nombre": "Vertiv"
@@ -5938,9 +5938,9 @@
       {
        "senal": "RELX",
        "pos": 12,
-       "score": 2.213935,
+       "score": 2.213932,
        "mom": 0.386439,
-       "vol": 0.174548,
+       "vol": 0.174549,
        "nombre": "RELX"
       },
       {
@@ -5954,7 +5954,7 @@
       {
        "senal": "XLV",
        "pos": 14,
-       "score": 2.098314,
+       "score": 2.098311,
        "mom": 0.256287,
        "vol": 0.12214,
        "nombre": "Salud"
@@ -5962,15 +5962,15 @@
       {
        "senal": "ORCL",
        "pos": 15,
-       "score": 1.960816,
+       "score": 1.960822,
        "mom": 0.664379,
-       "vol": 0.338828,
+       "vol": 0.338827,
        "nombre": "Oracle"
       },
       {
        "senal": "AVGO",
        "pos": 16,
-       "score": 1.79318,
+       "score": 1.793181,
        "mom": 1.081819,
        "vol": 0.603296,
        "nombre": "Broadcom"
@@ -5979,14 +5979,14 @@
        "senal": "QQQ",
        "pos": 17,
        "score": 1.716002,
-       "mom": 0.400569,
+       "mom": 0.400568,
        "vol": 0.233431,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "LLY",
        "pos": 18,
-       "score": 1.612137,
+       "score": 1.612136,
        "mom": 0.610118,
        "vol": 0.378453,
        "nombre": "Eli Lilly"
@@ -5994,15 +5994,15 @@
       {
        "senal": "DELL",
        "pos": 19,
-       "score": 1.555996,
-       "mom": 0.792666,
-       "vol": 0.509427,
+       "score": 1.555995,
+       "mom": 0.792665,
+       "vol": 0.509426,
        "nombre": "Dell Technologies"
       },
       {
        "senal": "CRM",
        "pos": 20,
-       "score": 1.422946,
+       "score": 1.422947,
        "mom": 0.368944,
        "vol": 0.259282,
        "nombre": "Salesforce"
@@ -6010,9 +6010,9 @@
       {
        "senal": "MSFT",
        "pos": 21,
-       "score": 1.403442,
+       "score": 1.403447,
        "mom": 0.282215,
-       "vol": 0.201088,
+       "vol": 0.201087,
        "nombre": "Microsoft"
       },
       {
@@ -6026,7 +6026,7 @@
       {
        "senal": "GOOG",
        "pos": 23,
-       "score": 1.274381,
+       "score": 1.27438,
        "mom": 0.337594,
        "vol": 0.264909,
        "nombre": "Alphabet"
@@ -6066,7 +6066,7 @@
       {
        "senal": "INTU",
        "pos": 28,
-       "score": 0.926632,
+       "score": 0.926631,
        "mom": 0.260061,
        "vol": 0.280652,
        "nombre": "Intuit"
@@ -6106,23 +6106,23 @@
       {
        "senal": "XLE",
        "pos": 33,
-       "score": 0.338197,
-       "mom": 0.066101,
+       "score": 0.338198,
+       "mom": 0.066102,
        "vol": 0.195452,
        "nombre": "Energía"
       },
       {
        "senal": "VLO",
        "pos": 34,
-       "score": 0.30648,
-       "mom": 0.094718,
+       "score": 0.306482,
+       "mom": 0.094719,
        "vol": 0.309052,
        "nombre": "Valero Energy"
       },
       {
        "senal": "CSCO",
        "pos": 35,
-       "score": 0.204958,
+       "score": 0.20496,
        "mom": 0.046145,
        "vol": 0.225143,
        "nombre": "Cisco"
@@ -6170,15 +6170,15 @@
       {
        "senal": "NVDA",
        "pos": 2,
-       "score": 3.389114,
+       "score": 3.389115,
        "mom": 1.83943,
-       "vol": 0.542747,
+       "vol": 0.542746,
        "nombre": "Nvidia"
       },
       {
        "senal": "VRT",
        "pos": 3,
-       "score": 2.965545,
+       "score": 2.965546,
        "mom": 1.506844,
        "vol": 0.508117,
        "nombre": "Vertiv"
@@ -6202,7 +6202,7 @@
       {
        "senal": "SAP",
        "pos": 6,
-       "score": 2.178635,
+       "score": 2.178634,
        "mom": 0.486752,
        "vol": 0.223421,
        "nombre": "SAP"
@@ -6226,15 +6226,15 @@
       {
        "senal": "BAC",
        "pos": 9,
-       "score": 1.725465,
-       "mom": 0.39872,
+       "score": 1.725468,
+       "mom": 0.398721,
        "vol": 0.23108,
        "nombre": "Bank of America"
       },
       {
        "senal": "XLP",
        "pos": 10,
-       "score": 1.695165,
+       "score": 1.695175,
        "mom": 0.165738,
        "vol": 0.097771,
        "nombre": "Consumo básico"
@@ -6243,14 +6243,14 @@
        "senal": "AVGO",
        "pos": 11,
        "score": 1.685881,
-       "mom": 0.862162,
-       "vol": 0.511401,
+       "mom": 0.862163,
+       "vol": 0.511402,
        "nombre": "Broadcom"
       },
       {
        "senal": "IBM",
        "pos": 12,
-       "score": 1.55886,
+       "score": 1.558862,
        "mom": 0.340301,
        "vol": 0.218301,
        "nombre": "IBM"
@@ -6258,7 +6258,7 @@
       {
        "senal": "VNQ",
        "pos": 13,
-       "score": 1.444734,
+       "score": 1.444733,
        "mom": 0.200786,
        "vol": 0.138978,
        "nombre": "Inmobiliario"
@@ -6266,9 +6266,9 @@
       {
        "senal": "ORCL",
        "pos": 14,
-       "score": 1.395434,
+       "score": 1.395437,
        "mom": 0.461944,
-       "vol": 0.33104,
+       "vol": 0.331039,
        "nombre": "Oracle"
       },
       {
@@ -6276,7 +6276,7 @@
        "pos": 15,
        "score": 1.376708,
        "mom": 0.654702,
-       "vol": 0.475556,
+       "vol": 0.475557,
        "nombre": "Dell Technologies"
       },
       {
@@ -6290,7 +6290,7 @@
       {
        "senal": "RELX",
        "pos": 17,
-       "score": 1.25451,
+       "score": 1.254509,
        "mom": 0.219673,
        "vol": 0.175107,
        "nombre": "RELX"
@@ -6298,7 +6298,7 @@
       {
        "senal": "GOOG",
        "pos": 18,
-       "score": 1.239517,
+       "score": 1.239519,
        "mom": 0.292668,
        "vol": 0.236114,
        "nombre": "Alphabet"
@@ -6306,7 +6306,7 @@
       {
        "senal": "QQQ",
        "pos": 19,
-       "score": 1.223374,
+       "score": 1.223375,
        "mom": 0.252909,
        "vol": 0.20673,
        "nombre": "Nasdaq-100"
@@ -6314,7 +6314,7 @@
       {
        "senal": "XLV",
        "pos": 20,
-       "score": 1.185853,
+       "score": 1.185851,
        "mom": 0.136203,
        "vol": 0.114857,
        "nombre": "Salud"
@@ -6322,7 +6322,7 @@
       {
        "senal": "LLY",
        "pos": 21,
-       "score": 1.176122,
+       "score": 1.176123,
        "mom": 0.410691,
        "vol": 0.349191,
        "nombre": "Eli Lilly"
@@ -6346,7 +6346,7 @@
       {
        "senal": "CSCO",
        "pos": 24,
-       "score": 0.739877,
+       "score": 0.739876,
        "mom": 0.168929,
        "vol": 0.228321,
        "nombre": "Cisco"
@@ -6378,9 +6378,9 @@
       {
        "senal": "XLE",
        "pos": 28,
-       "score": 0.405931,
+       "score": 0.40593,
        "mom": 0.083452,
-       "vol": 0.205581,
+       "vol": 0.205582,
        "nombre": "Energía"
       },
       {
@@ -6394,9 +6394,9 @@
       {
        "senal": "MSFT",
        "pos": 30,
-       "score": 0.371706,
+       "score": 0.371708,
        "mom": 0.078279,
-       "vol": 0.210595,
+       "vol": 0.210594,
        "nombre": "Microsoft"
       },
       {
@@ -6404,7 +6404,7 @@
        "pos": 31,
        "score": 0.289464,
        "mom": 0.07435,
-       "vol": 0.256855,
+       "vol": 0.256856,
        "nombre": "Intuit"
       },
       {
@@ -6490,7 +6490,7 @@
       {
        "senal": "NVDA",
        "pos": 3,
-       "score": 3.992701,
+       "score": 3.992702,
        "mom": 1.792288,
        "vol": 0.448891,
        "nombre": "Nvidia"
@@ -6498,7 +6498,7 @@
       {
        "senal": "VRT",
        "pos": 4,
-       "score": 2.950152,
+       "score": 2.950154,
        "mom": 1.65906,
        "vol": 0.562364,
        "nombre": "Vertiv"
@@ -6506,8 +6506,8 @@
       {
        "senal": "META",
        "pos": 5,
-       "score": 2.610525,
-       "mom": 0.627442,
+       "score": 2.610521,
+       "mom": 0.627441,
        "vol": 0.240351,
        "nombre": "Meta Platforms"
       },
@@ -6530,15 +6530,15 @@
       {
        "senal": "ORCL",
        "pos": 8,
-       "score": 2.247512,
+       "score": 2.247518,
        "mom": 0.774641,
-       "vol": 0.344666,
+       "vol": 0.344665,
        "nombre": "Oracle"
       },
       {
        "senal": "IBM",
        "pos": 9,
-       "score": 1.941744,
+       "score": 1.941743,
        "mom": 0.440727,
        "vol": 0.226975,
        "nombre": "IBM"
@@ -6546,7 +6546,7 @@
       {
        "senal": "XLP",
        "pos": 10,
-       "score": 1.856452,
+       "score": 1.856451,
        "mom": 0.178876,
        "vol": 0.096354,
        "nombre": "Consumo básico"
@@ -6570,8 +6570,8 @@
       {
        "senal": "BAC",
        "pos": 13,
-       "score": 1.709485,
-       "mom": 0.438951,
+       "score": 1.709487,
+       "mom": 0.438952,
        "vol": 0.256774,
        "nombre": "Bank of America"
       },
@@ -6586,7 +6586,7 @@
       {
        "senal": "DELL",
        "pos": 15,
-       "score": 1.423384,
+       "score": 1.423383,
        "mom": 0.693641,
        "vol": 0.487318,
        "nombre": "Dell Technologies"
@@ -6594,7 +6594,7 @@
       {
        "senal": "CSCO",
        "pos": 16,
-       "score": 1.27616,
+       "score": 1.276162,
        "mom": 0.210161,
        "vol": 0.164682,
        "nombre": "Cisco"
@@ -6618,7 +6618,7 @@
       {
        "senal": "RELX",
        "pos": 19,
-       "score": 1.136582,
+       "score": 1.136584,
        "mom": 0.208536,
        "vol": 0.183476,
        "nombre": "RELX"
@@ -6634,23 +6634,23 @@
       {
        "senal": "AVGO",
        "pos": 21,
-       "score": 1.066937,
-       "mom": 0.467629,
+       "score": 1.066938,
+       "mom": 0.46763,
        "vol": 0.438292,
        "nombre": "Broadcom"
       },
       {
        "senal": "VNQ",
        "pos": 22,
-       "score": 1.049345,
-       "mom": 0.143886,
+       "score": 1.049342,
+       "mom": 0.143885,
        "vol": 0.137119,
        "nombre": "Inmobiliario"
       },
       {
        "senal": "CRM",
        "pos": 23,
-       "score": 0.926789,
+       "score": 0.92679,
        "mom": 0.259614,
        "vol": 0.280122,
        "nombre": "Salesforce"
@@ -6666,7 +6666,7 @@
       {
        "senal": "XLE",
        "pos": 25,
-       "score": 0.859956,
+       "score": 0.859957,
        "mom": 0.167427,
        "vol": 0.194692,
        "nombre": "Energía"
@@ -6674,7 +6674,7 @@
       {
        "senal": "XLV",
        "pos": 26,
-       "score": 0.851449,
+       "score": 0.851448,
        "mom": 0.093092,
        "vol": 0.109334,
        "nombre": "Salud"
@@ -6690,7 +6690,7 @@
       {
        "senal": "MSFT",
        "pos": 28,
-       "score": 0.643918,
+       "score": 0.643921,
        "mom": 0.134524,
        "vol": 0.208915,
        "nombre": "Microsoft"
@@ -6714,15 +6714,15 @@
       {
        "senal": "VLO",
        "pos": 31,
-       "score": 0.3195,
+       "score": 0.319502,
        "mom": 0.10096,
-       "vol": 0.315993,
+       "vol": 0.315992,
        "nombre": "Valero Energy"
       },
       {
        "senal": "INTU",
        "pos": 32,
-       "score": 0.115648,
+       "score": 0.115649,
        "mom": 0.032856,
        "vol": 0.284106,
        "nombre": "Intuit"
@@ -6810,7 +6810,7 @@
       {
        "senal": "VRT",
        "pos": 4,
-       "score": 1.966303,
+       "score": 1.966305,
        "mom": 1.019281,
        "vol": 0.518374,
        "nombre": "Vertiv"
@@ -6818,15 +6818,15 @@
       {
        "senal": "SAP",
        "pos": 5,
-       "score": 1.961409,
+       "score": 1.961411,
        "mom": 0.440206,
-       "vol": 0.224434,
+       "vol": 0.224433,
        "nombre": "SAP"
       },
       {
        "senal": "META",
        "pos": 6,
-       "score": 1.94443,
+       "score": 1.944433,
        "mom": 0.506502,
        "vol": 0.260488,
        "nombre": "Meta Platforms"
@@ -6850,7 +6850,7 @@
       {
        "senal": "ORCL",
        "pos": 9,
-       "score": 1.717524,
+       "score": 1.717525,
        "mom": 0.504268,
        "vol": 0.293602,
        "nombre": "Oracle"
@@ -6858,9 +6858,9 @@
       {
        "senal": "AVGO",
        "pos": 10,
-       "score": 1.487042,
+       "score": 1.487041,
        "mom": 0.991209,
-       "vol": 0.666564,
+       "vol": 0.666565,
        "nombre": "Broadcom"
       },
       {
@@ -6883,7 +6883,7 @@
        "senal": "QQQ",
        "pos": 13,
        "score": 1.353653,
-       "mom": 0.233345,
+       "mom": 0.233346,
        "vol": 0.172382,
        "nombre": "Nasdaq-100"
       },
@@ -6898,7 +6898,7 @@
       {
        "senal": "CSCO",
        "pos": 15,
-       "score": 1.292832,
+       "score": 1.292836,
        "mom": 0.208749,
        "vol": 0.161466,
        "nombre": "Cisco"
@@ -6906,7 +6906,7 @@
       {
        "senal": "BAC",
        "pos": 16,
-       "score": 1.277198,
+       "score": 1.277199,
        "mom": 0.325152,
        "vol": 0.254582,
        "nombre": "Bank of America"
@@ -6914,7 +6914,7 @@
       {
        "senal": "GOOG",
        "pos": 17,
-       "score": 1.207921,
+       "score": 1.207923,
        "mom": 0.347844,
        "vol": 0.287969,
        "nombre": "Alphabet"
@@ -6922,7 +6922,7 @@
       {
        "senal": "XLP",
        "pos": 18,
-       "score": 1.099335,
+       "score": 1.099336,
        "mom": 0.108327,
        "vol": 0.098539,
        "nombre": "Consumo básico"
@@ -6938,7 +6938,7 @@
       {
        "senal": "DELL",
        "pos": 20,
-       "score": 0.884139,
+       "score": 0.88414,
        "mom": 0.405671,
        "vol": 0.458832,
        "nombre": "Dell Technologies"
@@ -6956,7 +6956,7 @@
        "pos": 22,
        "score": 0.67595,
        "mom": 0.203573,
-       "vol": 0.301166,
+       "vol": 0.301165,
        "nombre": "Eli Lilly"
       },
       {
@@ -6964,7 +6964,7 @@
        "pos": 23,
        "score": 0.634048,
        "mom": 0.103965,
-       "vol": 0.16397,
+       "vol": 0.163971,
        "nombre": "Inmobiliario"
       },
       {
@@ -6994,7 +6994,7 @@
       {
        "senal": "XLE",
        "pos": 27,
-       "score": 0.320002,
+       "score": 0.320001,
        "mom": 0.061034,
        "vol": 0.19073,
        "nombre": "Energía"
@@ -7004,7 +7004,7 @@
        "pos": 28,
        "score": 0.319539,
        "mom": 0.068092,
-       "vol": 0.213094,
+       "vol": 0.213093,
        "nombre": "Microsoft"
       },
       {
@@ -7034,7 +7034,7 @@
       {
        "senal": "XLV",
        "pos": 32,
-       "score": -0.03797,
+       "score": -0.037968,
        "mom": -0.004455,
        "vol": 0.117327,
        "nombre": "Salud"
@@ -7050,7 +7050,7 @@
       {
        "senal": "VLO",
        "pos": 34,
-       "score": -0.322324,
+       "score": -0.322325,
        "mom": -0.098604,
        "vol": 0.305916,
        "nombre": "Valero Energy"
@@ -7114,7 +7114,7 @@
       {
        "senal": "SAP",
        "pos": 3,
-       "score": 2.233125,
+       "score": 2.233124,
        "mom": 0.48786,
        "vol": 0.218465,
        "nombre": "SAP"
@@ -7154,7 +7154,7 @@
       {
        "senal": "META",
        "pos": 8,
-       "score": 1.497955,
+       "score": 1.497958,
        "mom": 0.409992,
        "vol": 0.273701,
        "nombre": "Meta Platforms"
@@ -7162,7 +7162,7 @@
       {
        "senal": "BAC",
        "pos": 9,
-       "score": 1.473337,
+       "score": 1.473338,
        "mom": 0.365762,
        "vol": 0.248254,
        "nombre": "Bank of America"
@@ -7178,9 +7178,9 @@
       {
        "senal": "IBM",
        "pos": 11,
-       "score": 1.277845,
+       "score": 1.277844,
        "mom": 0.418959,
-       "vol": 0.327863,
+       "vol": 0.327864,
        "nombre": "IBM"
       },
       {
@@ -7202,9 +7202,9 @@
       {
        "senal": "QQQ",
        "pos": 14,
-       "score": 1.050056,
+       "score": 1.050054,
        "mom": 0.196797,
-       "vol": 0.187415,
+       "vol": 0.187416,
        "nombre": "Nasdaq-100"
       },
       {
@@ -7212,7 +7212,7 @@
        "pos": 15,
        "score": 0.9539,
        "mom": 0.724353,
-       "vol": 0.759359,
+       "vol": 0.75936,
        "nombre": "Broadcom"
       },
       {
@@ -7228,13 +7228,13 @@
        "pos": 17,
        "score": 0.920962,
        "mom": 0.518152,
-       "vol": 0.562621,
+       "vol": 0.56262,
        "nombre": "Nvidia"
       },
       {
        "senal": "RELX",
        "pos": 18,
-       "score": 0.880813,
+       "score": 0.880815,
        "mom": 0.15645,
        "vol": 0.17762,
        "nombre": "RELX"
@@ -7258,7 +7258,7 @@
       {
        "senal": "XLP",
        "pos": 21,
-       "score": 0.762858,
+       "score": 0.762859,
        "mom": 0.09066,
        "vol": 0.118842,
        "nombre": "Consumo básico"
@@ -7274,9 +7274,9 @@
       {
        "senal": "VNQ",
        "pos": 23,
-       "score": 0.540299,
+       "score": 0.540298,
        "mom": 0.100408,
-       "vol": 0.185838,
+       "vol": 0.185839,
        "nombre": "Inmobiliario"
       },
       {
@@ -7298,7 +7298,7 @@
       {
        "senal": "CRM",
        "pos": 26,
-       "score": 0.302436,
+       "score": 0.302437,
        "mom": 0.11265,
        "vol": 0.372475,
        "nombre": "Salesforce"
@@ -7306,9 +7306,9 @@
       {
        "senal": "XLE",
        "pos": 27,
-       "score": 0.270095,
+       "score": 0.270096,
        "mom": 0.051155,
-       "vol": 0.189397,
+       "vol": 0.189396,
        "nombre": "Energía"
       },
       {
@@ -7322,7 +7322,7 @@
       {
        "senal": "DELL",
        "pos": 29,
-       "score": 0.231444,
+       "score": 0.231445,
        "mom": 0.11086,
        "vol": 0.478992,
        "nombre": "Dell Technologies"
@@ -7330,7 +7330,7 @@
       {
        "senal": "XLV",
        "pos": 30,
-       "score": 0.221533,
+       "score": 0.221534,
        "mom": 0.03026,
        "vol": 0.136594,
        "nombre": "Salud"
@@ -7338,7 +7338,7 @@
       {
        "senal": "MSFT",
        "pos": 31,
-       "score": 0.037048,
+       "score": 0.037047,
        "mom": 0.00907,
        "vol": 0.244831,
        "nombre": "Microsoft"
@@ -7346,7 +7346,7 @@
       {
        "senal": "VLO",
        "pos": 32,
-       "score": -0.11109,
+       "score": -0.111091,
        "mom": -0.031915,
        "vol": 0.28729,
        "nombre": "Valero Energy"
@@ -7434,7 +7434,7 @@
       {
        "senal": "CSCO",
        "pos": 4,
-       "score": 1.926387,
+       "score": 1.926384,
        "mom": 0.325051,
        "vol": 0.168736,
        "nombre": "Cisco"
@@ -7442,7 +7442,7 @@
       {
        "senal": "SAP",
        "pos": 5,
-       "score": 1.902379,
+       "score": 1.902378,
        "mom": 0.427734,
        "vol": 0.224842,
        "nombre": "SAP"
@@ -7458,9 +7458,9 @@
       {
        "senal": "META",
        "pos": 7,
-       "score": 1.371503,
+       "score": 1.371506,
        "mom": 0.379879,
-       "vol": 0.27698,
+       "vol": 0.276979,
        "nombre": "Meta Platforms"
       },
       {
@@ -7474,7 +7474,7 @@
       {
        "senal": "BAC",
        "pos": 9,
-       "score": 1.166365,
+       "score": 1.166368,
        "mom": 0.237934,
        "vol": 0.203996,
        "nombre": "Bank of America"
@@ -7484,7 +7484,7 @@
        "pos": 10,
        "score": 1.10672,
        "mom": 0.366409,
-       "vol": 0.331076,
+       "vol": 0.331077,
        "nombre": "IBM"
       },
       {
@@ -7506,15 +7506,15 @@
       {
        "senal": "XLP",
        "pos": 13,
-       "score": 0.855045,
+       "score": 0.85505,
        "mom": 0.110406,
-       "vol": 0.129123,
+       "vol": 0.129122,
        "nombre": "Consumo básico"
       },
       {
        "senal": "RELX",
        "pos": 14,
-       "score": 0.785094,
+       "score": 0.785093,
        "mom": 0.137534,
        "vol": 0.175181,
        "nombre": "RELX"
@@ -7522,7 +7522,7 @@
       {
        "senal": "QQQ",
        "pos": 15,
-       "score": 0.766727,
+       "score": 0.766726,
        "mom": 0.149782,
        "vol": 0.195353,
        "nombre": "Nasdaq-100"
@@ -7530,7 +7530,7 @@
       {
        "senal": "ORCL",
        "pos": 16,
-       "score": 0.691533,
+       "score": 0.691534,
        "mom": 0.336307,
        "vol": 0.48632,
        "nombre": "Oracle"
@@ -7539,8 +7539,8 @@
        "senal": "VNQ",
        "pos": 17,
        "score": 0.687547,
-       "mom": 0.119281,
-       "vol": 0.173488,
+       "mom": 0.119282,
+       "vol": 0.173489,
        "nombre": "Inmobiliario"
       },
       {
@@ -7554,8 +7554,8 @@
       {
        "senal": "LLY",
        "pos": 19,
-       "score": 0.659851,
-       "mom": 0.191078,
+       "score": 0.659852,
+       "mom": 0.191079,
        "vol": 0.289578,
        "nombre": "Eli Lilly"
       },
@@ -7563,16 +7563,16 @@
        "senal": "AVGO",
        "pos": 20,
        "score": 0.649098,
-       "mom": 0.518466,
+       "mom": 0.518467,
        "vol": 0.798749,
        "nombre": "Broadcom"
       },
       {
        "senal": "NVDA",
        "pos": 21,
-       "score": 0.635413,
-       "mom": 0.382858,
-       "vol": 0.602535,
+       "score": 0.635414,
+       "mom": 0.382859,
+       "vol": 0.602534,
        "nombre": "Nvidia"
       },
       {
@@ -7602,7 +7602,7 @@
       {
        "senal": "GOOG",
        "pos": 25,
-       "score": 0.409542,
+       "score": 0.409543,
        "mom": 0.135156,
        "vol": 0.330016,
        "nombre": "Alphabet"
@@ -7610,15 +7610,15 @@
       {
        "senal": "VRT",
        "pos": 26,
-       "score": 0.194324,
+       "score": 0.194325,
        "mom": 0.166302,
-       "vol": 0.855795,
+       "vol": 0.855794,
        "nombre": "Vertiv"
       },
       {
        "senal": "XLV",
        "pos": 27,
-       "score": 0.157742,
+       "score": 0.157741,
        "mom": 0.020447,
        "vol": 0.129625,
        "nombre": "Salud"
@@ -7636,13 +7636,13 @@
        "pos": 29,
        "score": -0.019375,
        "mom": -0.00683,
-       "vol": 0.352514,
+       "vol": 0.352513,
        "nombre": "Salesforce"
       },
       {
        "senal": "XLE",
        "pos": 30,
-       "score": -0.06185,
+       "score": -0.061849,
        "mom": -0.012136,
        "vol": 0.196222,
        "nombre": "Energía"
@@ -7660,7 +7660,7 @@
        "pos": 32,
        "score": -0.190638,
        "mom": -0.085957,
-       "vol": 0.450893,
+       "vol": 0.450892,
        "nombre": "Dell Technologies"
       },
       {
@@ -7698,9 +7698,9 @@
       {
        "senal": "VLO",
        "pos": 37,
-       "score": -0.629761,
+       "score": -0.62976,
        "mom": -0.211389,
-       "vol": 0.335666,
+       "vol": 0.335667,
        "nombre": "Valero Energy"
       },
       {
@@ -7738,7 +7738,7 @@
       {
        "senal": "CSCO",
        "pos": 3,
-       "score": 1.794925,
+       "score": 1.794924,
        "mom": 0.344012,
        "vol": 0.191658,
        "nombre": "Cisco"
@@ -7746,9 +7746,9 @@
       {
        "senal": "SAP",
        "pos": 4,
-       "score": 1.779696,
+       "score": 1.779693,
        "mom": 0.499965,
-       "vol": 0.280927,
+       "vol": 0.280928,
        "nombre": "SAP"
       },
       {
@@ -7762,7 +7762,7 @@
       {
        "senal": "IBM",
        "pos": 6,
-       "score": 1.532434,
+       "score": 1.532431,
        "mom": 0.546464,
        "vol": 0.356599,
        "nombre": "IBM"
@@ -7778,7 +7778,7 @@
       {
        "senal": "RELX",
        "pos": 8,
-       "score": 1.260982,
+       "score": 1.26098,
        "mom": 0.24595,
        "vol": 0.195047,
        "nombre": "RELX"
@@ -7787,14 +7787,14 @@
        "senal": "VNQ",
        "pos": 9,
        "score": 1.070218,
-       "mom": 0.184406,
-       "vol": 0.172307,
+       "mom": 0.184407,
+       "vol": 0.172308,
        "nombre": "Inmobiliario"
       },
       {
        "senal": "META",
        "pos": 10,
-       "score": 1.022704,
+       "score": 1.022705,
        "mom": 0.34473,
        "vol": 0.337077,
        "nombre": "Meta Platforms"
@@ -7810,7 +7810,7 @@
       {
        "senal": "XLP",
        "pos": 12,
-       "score": 0.729299,
+       "score": 0.7293,
        "mom": 0.109842,
        "vol": 0.150613,
        "nombre": "Consumo básico"
@@ -7835,8 +7835,8 @@
        "senal": "AVGO",
        "pos": 15,
        "score": 0.511498,
-       "mom": 0.303397,
-       "vol": 0.593154,
+       "mom": 0.303398,
+       "vol": 0.593155,
        "nombre": "Broadcom"
       },
       {
@@ -7860,15 +7860,15 @@
        "pos": 18,
        "score": 0.45525,
        "mom": 0.238377,
-       "vol": 0.523619,
+       "vol": 0.523618,
        "nombre": "Oracle"
       },
       {
        "senal": "XLV",
        "pos": 19,
        "score": 0.452859,
-       "mom": 0.057271,
-       "vol": 0.126465,
+       "mom": 0.05727,
+       "vol": 0.126464,
        "nombre": "Salud"
       },
       {
@@ -7922,7 +7922,7 @@
       {
        "senal": "LLY",
        "pos": 26,
-       "score": 0.1974,
+       "score": 0.197399,
        "mom": 0.064238,
        "vol": 0.32542,
        "nombre": "Eli Lilly"
@@ -7956,7 +7956,7 @@
        "pos": 30,
        "score": -0.11085,
        "mom": -0.028444,
-       "vol": 0.256598,
+       "vol": 0.256597,
        "nombre": "Microsoft"
       },
       {
@@ -7971,7 +7971,7 @@
        "senal": "VRT",
        "pos": 32,
        "score": -0.233105,
-       "mom": -0.222657,
+       "mom": -0.222656,
        "vol": 0.955176,
        "nombre": "Vertiv"
       },
@@ -7994,7 +7994,7 @@
       {
        "senal": "DELL",
        "pos": 35,
-       "score": -0.535562,
+       "score": -0.535561,
        "mom": -0.2606,
        "vol": 0.486592,
        "nombre": "Dell Technologies"
@@ -8058,9 +8058,9 @@
       {
        "senal": "SAP",
        "pos": 4,
-       "score": 1.532077,
+       "score": 1.532076,
        "mom": 0.601568,
-       "vol": 0.392648,
+       "vol": 0.392649,
        "nombre": "SAP"
       },
       {
@@ -8074,7 +8074,7 @@
       {
        "senal": "IBM",
        "pos": 6,
-       "score": 1.391204,
+       "score": 1.391201,
        "mom": 0.483341,
        "vol": 0.347427,
        "nombre": "IBM"
@@ -8082,23 +8082,23 @@
       {
        "senal": "CSCO",
        "pos": 7,
-       "score": 0.890574,
-       "mom": 0.27879,
+       "score": 0.890572,
+       "mom": 0.278789,
        "vol": 0.313045,
        "nombre": "Cisco"
       },
       {
        "senal": "BABA",
        "pos": 8,
-       "score": 0.881218,
-       "mom": 0.557642,
+       "score": 0.881217,
+       "mom": 0.557641,
        "vol": 0.632808,
        "nombre": "Alibaba"
       },
       {
        "senal": "RELX",
        "pos": 9,
-       "score": 0.846802,
+       "score": 0.846801,
        "mom": 0.249031,
        "vol": 0.294084,
        "nombre": "RELX"
@@ -8162,8 +8162,8 @@
       {
        "senal": "VNQ",
        "pos": 17,
-       "score": 0.435889,
-       "mom": 0.105106,
+       "score": 0.43589,
+       "mom": 0.105107,
        "vol": 0.241131,
        "nombre": "Inmobiliario"
       },
@@ -8202,7 +8202,7 @@
       {
        "senal": "INTU",
        "pos": 22,
-       "score": 0.215248,
+       "score": 0.215249,
        "mom": 0.095588,
        "vol": 0.444083,
        "nombre": "Intuit"
@@ -8226,9 +8226,9 @@
       {
        "senal": "BAC",
        "pos": 25,
-       "score": 0.052937,
+       "score": 0.052938,
        "mom": 0.021882,
-       "vol": 0.413352,
+       "vol": 0.413351,
        "nombre": "Bank of America"
       },
       {
@@ -8242,7 +8242,7 @@
       {
        "senal": "XLV",
        "pos": 27,
-       "score": -0.032921,
+       "score": -0.03292,
        "mom": -0.006699,
        "vol": 0.203489,
        "nombre": "Salud"
@@ -8267,7 +8267,7 @@
        "senal": "GOOG",
        "pos": 30,
        "score": -0.178649,
-       "mom": -0.070752,
+       "mom": -0.070751,
        "vol": 0.396037,
        "nombre": "Alphabet"
       },
@@ -8314,7 +8314,7 @@
       {
        "senal": "VLO",
        "pos": 36,
-       "score": -0.46819,
+       "score": -0.468191,
        "mom": -0.244545,
        "vol": 0.52232,
        "nombre": "Valero Energy"
@@ -8378,7 +8378,7 @@
       {
        "senal": "IBM",
        "pos": 5,
-       "score": 1.553237,
+       "score": 1.553236,
        "mom": 0.543246,
        "vol": 0.349751,
        "nombre": "IBM"
@@ -8386,9 +8386,9 @@
       {
        "senal": "SAP",
        "pos": 6,
-       "score": 1.326743,
+       "score": 1.326742,
        "mom": 0.515038,
-       "vol": 0.388197,
+       "vol": 0.388198,
        "nombre": "SAP"
       },
       {
@@ -8396,7 +8396,7 @@
        "pos": 7,
        "score": 1.125044,
        "mom": 0.366727,
-       "vol": 0.325967,
+       "vol": 0.325966,
        "nombre": "Cisco"
       },
       {
@@ -8436,13 +8436,13 @@
        "pos": 12,
        "score": 0.66103,
        "mom": 0.193549,
-       "vol": 0.292798,
+       "vol": 0.292799,
        "nombre": "RELX"
       },
       {
        "senal": "XLP",
        "pos": 13,
-       "score": 0.531755,
+       "score": 0.531753,
        "mom": 0.101416,
        "vol": 0.190719,
        "nombre": "Consumo básico"
@@ -8466,15 +8466,15 @@
       {
        "senal": "INTU",
        "pos": 16,
-       "score": 0.393942,
-       "mom": 0.153906,
+       "score": 0.393941,
+       "mom": 0.153905,
        "vol": 0.390681,
        "nombre": "Intuit"
       },
       {
        "senal": "VNQ",
        "pos": 17,
-       "score": 0.387257,
+       "score": 0.387256,
        "mom": 0.096919,
        "vol": 0.25027,
        "nombre": "Inmobiliario"
@@ -8482,7 +8482,7 @@
       {
        "senal": "ORCL",
        "pos": 18,
-       "score": 0.371947,
+       "score": 0.371946,
        "mom": 0.185401,
        "vol": 0.498462,
        "nombre": "Oracle"
@@ -8554,7 +8554,7 @@
       {
        "senal": "CRM",
        "pos": 27,
-       "score": 0.095893,
+       "score": 0.095894,
        "mom": 0.038206,
        "vol": 0.398425,
        "nombre": "Salesforce"
@@ -8570,9 +8570,9 @@
       {
        "senal": "XLE",
        "pos": 29,
-       "score": -0.219409,
+       "score": -0.21941,
        "mom": -0.083495,
-       "vol": 0.380545,
+       "vol": 0.380544,
        "nombre": "Energía"
       },
       {
@@ -8586,7 +8586,7 @@
       {
        "senal": "DELL",
        "pos": 31,
-       "score": -0.259278,
+       "score": -0.259277,
        "mom": -0.179008,
        "vol": 0.690411,
        "nombre": "Dell Technologies"
@@ -8682,7 +8682,7 @@
       {
        "senal": "IBM",
        "pos": 4,
-       "score": 1.827899,
+       "score": 1.827898,
        "mom": 0.58065,
        "vol": 0.31766,
        "nombre": "IBM"
@@ -8698,9 +8698,9 @@
       {
        "senal": "CSCO",
        "pos": 6,
-       "score": 1.426874,
-       "mom": 0.462468,
-       "vol": 0.324113,
+       "score": 1.426873,
+       "mom": 0.462467,
+       "vol": 0.324112,
        "nombre": "Cisco"
       },
       {
@@ -8730,7 +8730,7 @@
       {
        "senal": "AVGO",
        "pos": 10,
-       "score": 1.239079,
+       "score": 1.23908,
        "mom": 0.735072,
        "vol": 0.59324,
        "nombre": "Broadcom"
@@ -8738,7 +8738,7 @@
       {
        "senal": "META",
        "pos": 11,
-       "score": 1.095535,
+       "score": 1.095536,
        "mom": 0.559753,
        "vol": 0.51094,
        "nombre": "Meta Platforms"
@@ -8746,7 +8746,7 @@
       {
        "senal": "ORCL",
        "pos": 12,
-       "score": 1.083938,
+       "score": 1.083937,
        "mom": 0.580848,
        "vol": 0.535869,
        "nombre": "Oracle"
@@ -8770,7 +8770,7 @@
       {
        "senal": "INTU",
        "pos": 15,
-       "score": 0.616673,
+       "score": 0.616672,
        "mom": 0.222898,
        "vol": 0.361453,
        "nombre": "Intuit"
@@ -8778,7 +8778,7 @@
       {
        "senal": "MSFT",
        "pos": 16,
-       "score": 0.60896,
+       "score": 0.608959,
        "mom": 0.198096,
        "vol": 0.325303,
        "nombre": "Microsoft"
@@ -8794,7 +8794,7 @@
       {
        "senal": "NVDA",
        "pos": 18,
-       "score": 0.599401,
+       "score": 0.5994,
        "mom": 0.350538,
        "vol": 0.584814,
        "nombre": "Nvidia"
@@ -8802,7 +8802,7 @@
       {
        "senal": "RELX",
        "pos": 19,
-       "score": 0.588062,
+       "score": 0.588061,
        "mom": 0.168464,
        "vol": 0.286474,
        "nombre": "RELX"
@@ -8810,7 +8810,7 @@
       {
        "senal": "BAC",
        "pos": 20,
-       "score": 0.533498,
+       "score": 0.5335,
        "mom": 0.202672,
        "vol": 0.379892,
        "nombre": "Bank of America"
@@ -8826,7 +8826,7 @@
       {
        "senal": "QQQ",
        "pos": 22,
-       "score": 0.490938,
+       "score": 0.490939,
        "mom": 0.177645,
        "vol": 0.361849,
        "nombre": "Nasdaq-100"
@@ -8874,7 +8874,7 @@
       {
        "senal": "VNQ",
        "pos": 28,
-       "score": 0.097827,
+       "score": 0.097826,
        "mom": 0.023233,
        "vol": 0.23749,
        "nombre": "Inmobiliario"
@@ -8882,7 +8882,7 @@
       {
        "senal": "GOOG",
        "pos": 29,
-       "score": 0.07701,
+       "score": 0.077011,
        "mom": 0.029406,
        "vol": 0.381843,
        "nombre": "Alphabet"
@@ -8916,7 +8916,7 @@
        "pos": 33,
        "score": -0.158092,
        "mom": -0.06011,
-       "vol": 0.380221,
+       "vol": 0.38022,
        "nombre": "Energía"
       },
       {
@@ -8946,8 +8946,8 @@
       {
        "senal": "XLV",
        "pos": 37,
-       "score": -0.345202,
-       "mom": -0.083857,
+       "score": -0.345203,
+       "mom": -0.083858,
        "vol": 0.242923,
        "nombre": "Salud"
       },
@@ -8994,7 +8994,7 @@
       {
        "senal": "AVGO",
        "pos": 4,
-       "score": 2.562352,
+       "score": 2.562353,
        "mom": 0.824389,
        "vol": 0.321731,
        "nombre": "Broadcom"
@@ -9002,7 +9002,7 @@
       {
        "senal": "CSCO",
        "pos": 5,
-       "score": 2.143169,
+       "score": 2.143172,
        "mom": 0.383993,
        "vol": 0.17917,
        "nombre": "Cisco"
@@ -9035,8 +9035,8 @@
        "senal": "NVDA",
        "pos": 9,
        "score": 1.638386,
-       "mom": 0.490543,
-       "vol": 0.299406,
+       "mom": 0.490544,
+       "vol": 0.299407,
        "nombre": "Nvidia"
       },
       {
@@ -9050,7 +9050,7 @@
       {
        "senal": "MSFT",
        "pos": 11,
-       "score": 1.395822,
+       "score": 1.395821,
        "mom": 0.286434,
        "vol": 0.205208,
        "nombre": "Microsoft"
@@ -9074,7 +9074,7 @@
       {
        "senal": "SAP",
        "pos": 14,
-       "score": 1.361535,
+       "score": 1.361536,
        "mom": 0.3167,
        "vol": 0.232605,
        "nombre": "SAP"
@@ -9082,7 +9082,7 @@
       {
        "senal": "META",
        "pos": 15,
-       "score": 1.343783,
+       "score": 1.343782,
        "mom": 0.488727,
        "vol": 0.363695,
        "nombre": "Meta Platforms"
@@ -9106,7 +9106,7 @@
       {
        "senal": "IBM",
        "pos": 18,
-       "score": 1.106442,
+       "score": 1.106443,
        "mom": 0.279147,
        "vol": 0.252293,
        "nombre": "IBM"
@@ -9115,14 +9115,14 @@
        "senal": "INTU",
        "pos": 19,
        "score": 1.026507,
-       "mom": 0.253765,
-       "vol": 0.247212,
+       "mom": 0.253766,
+       "vol": 0.247213,
        "nombre": "Intuit"
       },
       {
        "senal": "BAC",
        "pos": 20,
-       "score": 0.987989,
+       "score": 0.987987,
        "mom": 0.188429,
        "vol": 0.19072,
        "nombre": "Bank of America"
@@ -9154,7 +9154,7 @@
       {
        "senal": "DELL",
        "pos": 24,
-       "score": 0.507003,
+       "score": 0.507002,
        "mom": 0.169312,
        "vol": 0.333947,
        "nombre": "Dell Technologies"
@@ -9202,15 +9202,15 @@
       {
        "senal": "XLE",
        "pos": 30,
-       "score": -0.070234,
+       "score": -0.070233,
        "mom": -0.013077,
-       "vol": 0.186189,
+       "vol": 0.18619,
        "nombre": "Energía"
       },
       {
        "senal": "XLP",
        "pos": 31,
-       "score": -0.07686,
+       "score": -0.076862,
        "mom": -0.008631,
        "vol": 0.112289,
        "nombre": "Consumo básico"
@@ -9242,7 +9242,7 @@
       {
        "senal": "VNQ",
        "pos": 35,
-       "score": -0.184848,
+       "score": -0.184847,
        "mom": -0.026663,
        "vol": 0.144242,
        "nombre": "Inmobiliario"
@@ -9260,13 +9260,13 @@
        "pos": 37,
        "score": -0.55792,
        "mom": -0.224917,
-       "vol": 0.403134,
+       "vol": 0.403135,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "XLV",
        "pos": 38,
-       "score": -0.80499,
+       "score": -0.804992,
        "mom": -0.156182,
        "vol": 0.194017,
        "nombre": "Salud"
@@ -9298,7 +9298,7 @@
       {
        "senal": "AVGO",
        "pos": 3,
-       "score": 2.353012,
+       "score": 2.353014,
        "mom": 0.737931,
        "vol": 0.313611,
        "nombre": "Broadcom"
@@ -9330,7 +9330,7 @@
       {
        "senal": "CSCO",
        "pos": 7,
-       "score": 1.692404,
+       "score": 1.692402,
        "mom": 0.333797,
        "vol": 0.197233,
        "nombre": "Cisco"
@@ -9338,7 +9338,7 @@
       {
        "senal": "NVDA",
        "pos": 8,
-       "score": 1.63824,
+       "score": 1.638239,
        "mom": 0.434619,
        "vol": 0.265296,
        "nombre": "Nvidia"
@@ -9346,7 +9346,7 @@
       {
        "senal": "BAC",
        "pos": 9,
-       "score": 1.582011,
+       "score": 1.582007,
        "mom": 0.301583,
        "vol": 0.190633,
        "nombre": "Bank of America"
@@ -9362,7 +9362,7 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 1.4485,
+       "score": 1.448499,
        "mom": 0.173632,
        "vol": 0.11987,
        "nombre": "Nasdaq-100"
@@ -9370,7 +9370,7 @@
       {
        "senal": "GOOG",
        "pos": 12,
-       "score": 1.309425,
+       "score": 1.309427,
        "mom": 0.281614,
        "vol": 0.215067,
        "nombre": "Alphabet"
@@ -9378,7 +9378,7 @@
       {
        "senal": "MSFT",
        "pos": 13,
-       "score": 1.237551,
+       "score": 1.23755,
        "mom": 0.186368,
        "vol": 0.150594,
        "nombre": "Microsoft"
@@ -9386,8 +9386,8 @@
       {
        "senal": "META",
        "pos": 14,
-       "score": 0.887633,
-       "mom": 0.293626,
+       "score": 0.887632,
+       "mom": 0.293625,
        "vol": 0.330796,
        "nombre": "Meta Platforms"
       },
@@ -9418,7 +9418,7 @@
       {
        "senal": "VRT",
        "pos": 18,
-       "score": 0.689318,
+       "score": 0.689319,
        "mom": 0.283409,
        "vol": 0.411143,
        "nombre": "Vertiv"
@@ -9450,8 +9450,8 @@
       {
        "senal": "VLO",
        "pos": 22,
-       "score": 0.540258,
-       "mom": 0.16269,
+       "score": 0.540257,
+       "mom": 0.162689,
        "vol": 0.301133,
        "nombre": "Valero Energy"
       },
@@ -9466,7 +9466,7 @@
       {
        "senal": "INTU",
        "pos": 24,
-       "score": 0.354561,
+       "score": 0.354562,
        "mom": 0.081007,
        "vol": 0.228472,
        "nombre": "Intuit"
@@ -9482,9 +9482,9 @@
       {
        "senal": "XLE",
        "pos": 26,
-       "score": 0.319877,
+       "score": 0.319876,
        "mom": 0.054743,
-       "vol": 0.171138,
+       "vol": 0.171139,
        "nombre": "Energía"
       },
       {
@@ -9507,7 +9507,7 @@
        "senal": "DELL",
        "pos": 29,
        "score": 0.129869,
-       "mom": 0.049187,
+       "mom": 0.049188,
        "vol": 0.378747,
        "nombre": "Dell Technologies"
       },
@@ -9530,7 +9530,7 @@
       {
        "senal": "RELX",
        "pos": 32,
-       "score": -0.006072,
+       "score": -0.006073,
        "mom": -0.001044,
        "vol": 0.171944,
        "nombre": "RELX"
@@ -9546,7 +9546,7 @@
       {
        "senal": "XLP",
        "pos": 34,
-       "score": -0.06853,
+       "score": -0.068528,
        "mom": -0.007405,
        "vol": 0.108056,
        "nombre": "Consumo básico"
@@ -9554,7 +9554,7 @@
       {
        "senal": "VNQ",
        "pos": 35,
-       "score": -0.188929,
+       "score": -0.18893,
        "mom": -0.024702,
        "vol": 0.130749,
        "nombre": "Inmobiliario"
@@ -9562,7 +9562,7 @@
       {
        "senal": "CRM",
        "pos": 36,
-       "score": -0.242904,
+       "score": -0.242905,
        "mom": -0.059761,
        "vol": 0.246025,
        "nombre": "Salesforce"
@@ -9571,14 +9571,14 @@
        "senal": "LLY",
        "pos": 37,
        "score": -0.395898,
-       "mom": -0.166781,
+       "mom": -0.16678,
        "vol": 0.421271,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "XLV",
        "pos": 38,
-       "score": -0.6474,
+       "score": -0.647399,
        "mom": -0.09591,
        "vol": 0.148147,
        "nombre": "Salud"
@@ -9610,7 +9610,7 @@
       {
        "senal": "AVGO",
        "pos": 3,
-       "score": 2.454204,
+       "score": 2.454205,
        "mom": 0.962335,
        "vol": 0.392117,
        "nombre": "Broadcom"
@@ -9634,15 +9634,15 @@
       {
        "senal": "QQQ",
        "pos": 6,
-       "score": 2.267271,
+       "score": 2.267275,
        "mom": 0.247515,
-       "vol": 0.109169,
+       "vol": 0.109168,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "MSFT",
        "pos": 7,
-       "score": 1.732562,
+       "score": 1.732561,
        "mom": 0.28421,
        "vol": 0.16404,
        "nombre": "Microsoft"
@@ -9674,7 +9674,7 @@
       {
        "senal": "GOOG",
        "pos": 11,
-       "score": 1.600425,
+       "score": 1.600427,
        "mom": 0.416503,
        "vol": 0.260245,
        "nombre": "Alphabet"
@@ -9682,7 +9682,7 @@
       {
        "senal": "IBM",
        "pos": 12,
-       "score": 1.526632,
+       "score": 1.526633,
        "mom": 0.403502,
        "vol": 0.264308,
        "nombre": "IBM"
@@ -9698,7 +9698,7 @@
       {
        "senal": "NVDA",
        "pos": 14,
-       "score": 1.435779,
+       "score": 1.435777,
        "mom": 0.405796,
        "vol": 0.282632,
        "nombre": "Nvidia"
@@ -9706,7 +9706,7 @@
       {
        "senal": "CSCO",
        "pos": 15,
-       "score": 1.432741,
+       "score": 1.43274,
        "mom": 0.273748,
        "vol": 0.191066,
        "nombre": "Cisco"
@@ -9714,7 +9714,7 @@
       {
        "senal": "BAC",
        "pos": 16,
-       "score": 1.387908,
+       "score": 1.387905,
        "mom": 0.262651,
        "vol": 0.189243,
        "nombre": "Bank of America"
@@ -9747,7 +9747,7 @@
        "senal": "ORCL",
        "pos": 20,
        "score": 0.832528,
-       "mom": 0.689379,
+       "mom": 0.689378,
        "vol": 0.828055,
        "nombre": "Oracle"
       },
@@ -9756,7 +9756,7 @@
        "pos": 21,
        "score": 0.828467,
        "mom": 0.382229,
-       "vol": 0.46137,
+       "vol": 0.461369,
        "nombre": "Vertiv"
       },
       {
@@ -9828,7 +9828,7 @@
        "pos": 30,
        "score": 0.251397,
        "mom": 0.042011,
-       "vol": 0.167111,
+       "vol": 0.167112,
        "nombre": "Energía"
       },
       {
@@ -9836,7 +9836,7 @@
        "pos": 31,
        "score": 0.240107,
        "mom": 0.049713,
-       "vol": 0.207046,
+       "vol": 0.207045,
        "nombre": "RELX"
       },
       {
@@ -9858,7 +9858,7 @@
       {
        "senal": "XLP",
        "pos": 34,
-       "score": 0.04265,
+       "score": 0.042651,
        "mom": 0.004443,
        "vol": 0.104169,
        "nombre": "Consumo básico"
@@ -9922,8 +9922,8 @@
       {
        "senal": "GOOG",
        "pos": 3,
-       "score": 2.349727,
-       "mom": 0.660234,
+       "score": 2.349729,
+       "mom": 0.660235,
        "vol": 0.280983,
        "nombre": "Alphabet"
       },
@@ -9962,7 +9962,7 @@
       {
        "senal": "QQQ",
        "pos": 8,
-       "score": 1.630166,
+       "score": 1.63017,
        "mom": 0.24076,
        "vol": 0.14769,
        "nombre": "Nasdaq-100"
@@ -9971,7 +9971,7 @@
        "senal": "NVDA",
        "pos": 9,
        "score": 1.472557,
-       "mom": 0.465086,
+       "mom": 0.465085,
        "vol": 0.315835,
        "nombre": "Nvidia"
       },
@@ -9986,7 +9986,7 @@
       {
        "senal": "IBM",
        "pos": 11,
-       "score": 1.377461,
+       "score": 1.377462,
        "mom": 0.37911,
        "vol": 0.275224,
        "nombre": "IBM"
@@ -9994,7 +9994,7 @@
       {
        "senal": "MSFT",
        "pos": 12,
-       "score": 1.364873,
+       "score": 1.364871,
        "mom": 0.229527,
        "vol": 0.168167,
        "nombre": "Microsoft"
@@ -10002,7 +10002,7 @@
       {
        "senal": "CSCO",
        "pos": 13,
-       "score": 1.261415,
+       "score": 1.261414,
        "mom": 0.2666,
        "vol": 0.21135,
        "nombre": "Cisco"
@@ -10018,7 +10018,7 @@
       {
        "senal": "VRT",
        "pos": 15,
-       "score": 1.06156,
+       "score": 1.061559,
        "mom": 0.513484,
        "vol": 0.483707,
        "nombre": "Vertiv"
@@ -10034,8 +10034,8 @@
       {
        "senal": "VLO",
        "pos": 17,
-       "score": 0.876912,
-       "mom": 0.249672,
+       "score": 0.87691,
+       "mom": 0.249671,
        "vol": 0.284717,
        "nombre": "Valero Energy"
       },
@@ -10090,7 +10090,7 @@
       {
        "senal": "ORCL",
        "pos": 24,
-       "score": 0.508037,
+       "score": 0.508038,
        "mom": 0.434873,
        "vol": 0.855987,
        "nombre": "Oracle"
@@ -10114,7 +10114,7 @@
       {
        "senal": "META",
        "pos": 27,
-       "score": 0.412071,
+       "score": 0.412073,
        "mom": 0.13245,
        "vol": 0.321424,
        "nombre": "Meta Platforms"
@@ -10130,9 +10130,9 @@
       {
        "senal": "INTU",
        "pos": 29,
-       "score": 0.19318,
+       "score": 0.193179,
        "mom": 0.047108,
-       "vol": 0.243858,
+       "vol": 0.243857,
        "nombre": "Intuit"
       },
       {
@@ -10146,7 +10146,7 @@
       {
        "senal": "XLV",
        "pos": 31,
-       "score": -0.028367,
+       "score": -0.028366,
        "mom": -0.003958,
        "vol": 0.139525,
        "nombre": "Salud"
@@ -10170,7 +10170,7 @@
       {
        "senal": "XLE",
        "pos": 34,
-       "score": -0.286131,
+       "score": -0.28613,
        "mom": -0.046775,
        "vol": 0.163476,
        "nombre": "Energía"
@@ -10194,7 +10194,7 @@
       {
        "senal": "XLP",
        "pos": 37,
-       "score": -0.521764,
+       "score": -0.521765,
        "mom": -0.058762,
        "vol": 0.112622,
        "nombre": "Consumo básico"
@@ -10204,7 +10204,7 @@
        "pos": 38,
        "score": -0.638291,
        "mom": -0.206078,
-       "vol": 0.32286,
+       "vol": 0.322859,
        "nombre": "Salesforce"
       }
      ]
@@ -10234,7 +10234,7 @@
       {
        "senal": "GOOG",
        "pos": 3,
-       "score": 2.079928,
+       "score": 2.079929,
        "mom": 0.686393,
        "vol": 0.330008,
        "nombre": "Alphabet"
@@ -10251,14 +10251,14 @@
        "senal": "VLO",
        "pos": 5,
        "score": 1.555134,
-       "mom": 0.487291,
+       "mom": 0.487292,
        "vol": 0.313344,
        "nombre": "Valero Energy"
       },
       {
        "senal": "CSCO",
        "pos": 6,
-       "score": 1.515527,
+       "score": 1.515526,
        "mom": 0.333178,
        "vol": 0.219843,
        "nombre": "Cisco"
@@ -10266,9 +10266,9 @@
       {
        "senal": "IBM",
        "pos": 7,
-       "score": 1.50073,
+       "score": 1.500732,
        "mom": 0.43999,
-       "vol": 0.293184,
+       "vol": 0.293183,
        "nombre": "IBM"
       },
       {
@@ -10290,7 +10290,7 @@
       {
        "senal": "LLY",
        "pos": 10,
-       "score": 1.289441,
+       "score": 1.289442,
        "mom": 0.403487,
        "vol": 0.312916,
        "nombre": "Eli Lilly"
@@ -10298,9 +10298,9 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 1.26012,
+       "score": 1.260123,
        "mom": 0.215871,
-       "vol": 0.17131,
+       "vol": 0.171309,
        "nombre": "Nasdaq-100"
       },
       {
@@ -10314,7 +10314,7 @@
       {
        "senal": "BAC",
        "pos": 13,
-       "score": 1.185298,
+       "score": 1.1853,
        "mom": 0.242521,
        "vol": 0.204607,
        "nombre": "Bank of America"
@@ -10364,7 +10364,7 @@
        "pos": 19,
        "score": 0.95879,
        "mom": 0.175894,
-       "vol": 0.183454,
+       "vol": 0.183455,
        "nombre": "Microsoft"
       },
       {
@@ -10378,7 +10378,7 @@
       {
        "senal": "NVDA",
        "pos": 21,
-       "score": 0.844035,
+       "score": 0.844036,
        "mom": 0.31833,
        "vol": 0.377152,
        "nombre": "Nvidia"
@@ -10394,15 +10394,15 @@
       {
        "senal": "XLE",
        "pos": 23,
-       "score": 0.473511,
-       "mom": 0.081965,
-       "vol": 0.173102,
+       "score": 0.473512,
+       "mom": 0.081966,
+       "vol": 0.173101,
        "nombre": "Energía"
       },
       {
        "senal": "VNQ",
        "pos": 24,
-       "score": 0.424226,
+       "score": 0.424225,
        "mom": 0.056072,
        "vol": 0.132175,
        "nombre": "Inmobiliario"
@@ -10420,7 +10420,7 @@
        "pos": 26,
        "score": 0.334335,
        "mom": 0.109227,
-       "vol": 0.3267,
+       "vol": 0.326699,
        "nombre": "Meta Platforms"
       },
       {
@@ -10428,7 +10428,7 @@
        "pos": 27,
        "score": 0.253959,
        "mom": 0.223948,
-       "vol": 0.881826,
+       "vol": 0.881825,
        "nombre": "Oracle"
       },
       {
@@ -10483,8 +10483,8 @@
        "senal": "INTU",
        "pos": 34,
        "score": 0.069569,
-       "mom": 0.015545,
-       "vol": 0.223441,
+       "mom": 0.015544,
+       "vol": 0.22344,
        "nombre": "Intuit"
       },
       {
@@ -10546,7 +10546,7 @@
       {
        "senal": "GOOG",
        "pos": 3,
-       "score": 1.8283,
+       "score": 1.828301,
        "mom": 0.532206,
        "vol": 0.291093,
        "nombre": "Alphabet"
@@ -10554,17 +10554,17 @@
       {
        "senal": "NVDA",
        "pos": 4,
-       "score": 1.516761,
+       "score": 1.516762,
        "mom": 0.553686,
-       "vol": 0.365045,
+       "vol": 0.365044,
        "nombre": "Nvidia"
       },
       {
        "senal": "CSCO",
        "pos": 5,
-       "score": 1.329065,
+       "score": 1.329063,
        "mom": 0.295077,
-       "vol": 0.222018,
+       "vol": 0.222019,
        "nombre": "Cisco"
       },
       {
@@ -10579,7 +10579,7 @@
        "senal": "AVGO",
        "pos": 7,
        "score": 1.120205,
-       "mom": 0.578286,
+       "mom": 0.578287,
        "vol": 0.516233,
        "nombre": "Broadcom"
       },
@@ -10610,9 +10610,9 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 1.01737,
+       "score": 1.017374,
        "mom": 0.182151,
-       "vol": 0.179041,
+       "vol": 0.17904,
        "nombre": "Nasdaq-100"
       },
       {
@@ -10634,7 +10634,7 @@
       {
        "senal": "MSFT",
        "pos": 14,
-       "score": 0.924669,
+       "score": 0.92467,
        "mom": 0.173776,
        "vol": 0.187933,
        "nombre": "Microsoft"
@@ -10642,7 +10642,7 @@
       {
        "senal": "VLO",
        "pos": 15,
-       "score": 0.826263,
+       "score": 0.826264,
        "mom": 0.252306,
        "vol": 0.305358,
        "nombre": "Valero Energy"
@@ -10650,7 +10650,7 @@
       {
        "senal": "IBM",
        "pos": 16,
-       "score": 0.706653,
+       "score": 0.706654,
        "mom": 0.188359,
        "vol": 0.26655,
        "nombre": "IBM"
@@ -10658,7 +10658,7 @@
       {
        "senal": "VRT",
        "pos": 17,
-       "score": 0.697649,
+       "score": 0.697648,
        "mom": 0.386437,
        "vol": 0.553914,
        "nombre": "Vertiv"
@@ -10683,14 +10683,14 @@
        "senal": "DELL",
        "pos": 20,
        "score": 0.474274,
-       "mom": 0.232224,
+       "mom": 0.232223,
        "vol": 0.48964,
        "nombre": "Dell Technologies"
       },
       {
        "senal": "INTU",
        "pos": 21,
-       "score": 0.459681,
+       "score": 0.459682,
        "mom": 0.106697,
        "vol": 0.232111,
        "nombre": "Intuit"
@@ -10708,7 +10708,7 @@
        "pos": 23,
        "score": 0.305872,
        "mom": 0.154687,
-       "vol": 0.505724,
+       "vol": 0.505723,
        "nombre": "Oracle"
       },
       {
@@ -10730,7 +10730,7 @@
       {
        "senal": "VNQ",
        "pos": 26,
-       "score": 0.129356,
+       "score": 0.129355,
        "mom": 0.015694,
        "vol": 0.121327,
        "nombre": "Inmobiliario"
@@ -10810,7 +10810,7 @@
       {
        "senal": "CRM",
        "pos": 36,
-       "score": -0.693177,
+       "score": -0.693178,
        "mom": -0.219668,
        "vol": 0.3169,
        "nombre": "Salesforce"
@@ -10826,7 +10826,7 @@
       {
        "senal": "RELX",
        "pos": 38,
-       "score": -0.947715,
+       "score": -0.947716,
        "mom": -0.176964,
        "vol": 0.186727,
        "nombre": "RELX"
@@ -10842,7 +10842,7 @@
       {
        "senal": "GOOG",
        "pos": 1,
-       "score": 3.609343,
+       "score": 3.609342,
        "mom": 0.973336,
        "vol": 0.269671,
        "nombre": "Alphabet"
@@ -10866,9 +10866,9 @@
       {
        "senal": "VRT",
        "pos": 4,
-       "score": 1.742223,
-       "mom": 0.959077,
-       "vol": 0.55049,
+       "score": 1.74222,
+       "mom": 0.959076,
+       "vol": 0.550491,
        "nombre": "Vertiv"
       },
       {
@@ -10890,15 +10890,15 @@
       {
        "senal": "QQQ",
        "pos": 7,
-       "score": 1.428168,
+       "score": 1.428172,
        "mom": 0.22995,
-       "vol": 0.161011,
+       "vol": 0.16101,
        "nombre": "Nasdaq-100"
       },
       {
        "senal": "AVGO",
        "pos": 8,
-       "score": 1.411428,
+       "score": 1.411427,
        "mom": 0.676246,
        "vol": 0.479122,
        "nombre": "Broadcom"
@@ -10930,7 +10930,7 @@
       {
        "senal": "BAC",
        "pos": 12,
-       "score": 0.940735,
+       "score": 0.940734,
        "mom": 0.180741,
        "vol": 0.192127,
        "nombre": "Bank of America"
@@ -10946,8 +10946,8 @@
       {
        "senal": "XLE",
        "pos": 14,
-       "score": 0.797383,
-       "mom": 0.159455,
+       "score": 0.797381,
+       "mom": 0.159454,
        "vol": 0.199973,
        "nombre": "Energía"
       },
@@ -11026,7 +11026,7 @@
       {
        "senal": "XLP",
        "pos": 24,
-       "score": 0.274835,
+       "score": 0.274834,
        "mom": 0.032632,
        "vol": 0.118735,
        "nombre": "Consumo básico"
@@ -11034,7 +11034,7 @@
       {
        "senal": "META",
        "pos": 25,
-       "score": 0.218347,
+       "score": 0.218346,
        "mom": 0.075665,
        "vol": 0.346536,
        "nombre": "Meta Platforms"
@@ -11059,8 +11059,8 @@
        "senal": "ORCL",
        "pos": 28,
        "score": 0.00232,
-       "mom": 0.001131,
-       "vol": 0.487235,
+       "mom": 0.00113,
+       "vol": 0.487234,
        "nombre": "Oracle"
       },
       {
@@ -11098,7 +11098,7 @@
       {
        "senal": "INTU",
        "pos": 33,
-       "score": -0.530608,
+       "score": -0.530609,
        "mom": -0.181699,
        "vol": 0.342435,
        "nombre": "Intuit"
@@ -11122,7 +11122,7 @@
       {
        "senal": "CRM",
        "pos": 36,
-       "score": -0.810359,
+       "score": -0.81036,
        "mom": -0.282606,
        "vol": 0.348741,
        "nombre": "Salesforce"
@@ -11138,7 +11138,7 @@
       {
        "senal": "RELX",
        "pos": 38,
-       "score": -1.057417,
+       "score": -1.057418,
        "mom": -0.248129,
        "vol": 0.234656,
        "nombre": "RELX"
@@ -11154,7 +11154,7 @@
       {
        "senal": "GOOG",
        "pos": 1,
-       "score": 4.522801,
+       "score": 4.522799,
        "mom": 0.99889,
        "vol": 0.220857,
        "nombre": "Alphabet"
@@ -11163,7 +11163,7 @@
        "senal": "VRT",
        "pos": 2,
        "score": 3.551949,
-       "mom": 2.533856,
+       "mom": 2.533855,
        "vol": 0.71337,
        "nombre": "Vertiv"
       },
@@ -11178,7 +11178,7 @@
       {
        "senal": "QQQ",
        "pos": 4,
-       "score": 2.005646,
+       "score": 2.005651,
        "mom": 0.299712,
        "vol": 0.149434,
        "nombre": "Nasdaq-100"
@@ -11202,7 +11202,7 @@
       {
        "senal": "VLO",
        "pos": 7,
-       "score": 1.70975,
+       "score": 1.709751,
        "mom": 0.595029,
        "vol": 0.348021,
        "nombre": "Valero Energy"
@@ -11260,7 +11260,7 @@
        "pos": 14,
        "score": 1.024907,
        "mom": 0.654734,
-       "vol": 0.638823,
+       "vol": 0.638822,
        "nombre": "Dell Technologies"
       },
       {
@@ -11274,7 +11274,7 @@
       {
        "senal": "CSCO",
        "pos": 16,
-       "score": 0.950249,
+       "score": 0.95025,
        "mom": 0.318922,
        "vol": 0.335619,
        "nombre": "Cisco"
@@ -11282,7 +11282,7 @@
       {
        "senal": "BAC",
        "pos": 17,
-       "score": 0.878788,
+       "score": 0.878786,
        "mom": 0.2141,
        "vol": 0.243631,
        "nombre": "Bank of America"
@@ -11298,7 +11298,7 @@
       {
        "senal": "VNQ",
        "pos": 19,
-       "score": 0.759454,
+       "score": 0.759455,
        "mom": 0.087289,
        "vol": 0.114936,
        "nombre": "Inmobiliario"
@@ -11322,7 +11322,7 @@
       {
        "senal": "META",
        "pos": 22,
-       "score": 0.371586,
+       "score": 0.371585,
        "mom": 0.127153,
        "vol": 0.342191,
        "nombre": "Meta Platforms"
@@ -11434,9 +11434,9 @@
       {
        "senal": "CRM",
        "pos": 36,
-       "score": -0.665245,
+       "score": -0.665246,
        "mom": -0.269408,
-       "vol": 0.404976,
+       "vol": 0.404975,
        "nombre": "Salesforce"
       },
       {
@@ -11474,7 +11474,7 @@
       {
        "senal": "VLO",
        "pos": 2,
-       "score": 2.899293,
+       "score": 2.899294,
        "mom": 1.190913,
        "vol": 0.41076,
        "nombre": "Valero Energy"
@@ -11482,7 +11482,7 @@
       {
        "senal": "XLE",
        "pos": 3,
-       "score": 2.694599,
+       "score": 2.694601,
        "mom": 0.57085,
        "vol": 0.21185,
        "nombre": "Energía"
@@ -11506,7 +11506,7 @@
       {
        "senal": "NVDA",
        "pos": 6,
-       "score": 1.623525,
+       "score": 1.623524,
        "mom": 0.601553,
        "vol": 0.370523,
        "nombre": "Nvidia"
@@ -11530,7 +11530,7 @@
       {
        "senal": "QQQ",
        "pos": 9,
-       "score": 1.196398,
+       "score": 1.1964,
        "mom": 0.21979,
        "vol": 0.18371,
        "nombre": "Nasdaq-100"
@@ -11538,7 +11538,7 @@
       {
        "senal": "CSCO",
        "pos": 10,
-       "score": 1.019476,
+       "score": 1.019477,
        "mom": 0.367541,
        "vol": 0.360519,
        "nombre": "Cisco"
@@ -11554,7 +11554,7 @@
       {
        "senal": "BAC",
        "pos": 12,
-       "score": 0.944487,
+       "score": 0.944485,
        "mom": 0.249912,
        "vol": 0.264601,
        "nombre": "Bank of America"
@@ -11618,7 +11618,7 @@
       {
        "senal": "VNQ",
        "pos": 20,
-       "score": 0.310644,
+       "score": 0.310643,
        "mom": 0.044124,
        "vol": 0.142041,
        "nombre": "Inmobiliario"
@@ -11660,13 +11660,13 @@
        "pos": 25,
        "score": 0.072804,
        "mom": 0.030736,
-       "vol": 0.422174,
+       "vol": 0.422173,
        "nombre": "Eli Lilly"
       },
       {
        "senal": "IBM",
        "pos": 26,
-       "score": 0.058368,
+       "score": 0.058369,
        "mom": 0.027274,
        "vol": 0.467276,
        "nombre": "IBM"
@@ -11683,7 +11683,7 @@
        "senal": "MSFT",
        "pos": 28,
        "score": -0.170651,
-       "mom": -0.056308,
+       "mom": -0.056307,
        "vol": 0.329957,
        "nombre": "Microsoft"
       },
@@ -11730,15 +11730,15 @@
       {
        "senal": "CRM",
        "pos": 34,
-       "score": -0.703544,
+       "score": -0.703545,
        "mom": -0.301872,
-       "vol": 0.429074,
+       "vol": 0.429073,
        "nombre": "Salesforce"
       },
       {
        "senal": "RELX",
        "pos": 35,
-       "score": -0.821755,
+       "score": -0.821754,
        "mom": -0.383563,
        "vol": 0.466761,
        "nombre": "RELX"
@@ -11778,7 +11778,7 @@
       {
        "senal": "GOOG",
        "pos": 1,
-       "score": 3.569018,
+       "score": 3.569017,
        "mom": 1.2173,
        "vol": 0.341074,
        "nombre": "Alphabet"
@@ -11794,7 +11794,7 @@
       {
        "senal": "VRT",
        "pos": 3,
-       "score": 2.710914,
+       "score": 2.710913,
        "mom": 2.047309,
        "vol": 0.75521,
        "nombre": "Vertiv"
@@ -11810,7 +11810,7 @@
       {
        "senal": "XLE",
        "pos": 5,
-       "score": 2.213972,
+       "score": 2.213973,
        "mom": 0.510243,
        "vol": 0.230465,
        "nombre": "Energía"
@@ -11826,7 +11826,7 @@
       {
        "senal": "QQQ",
        "pos": 7,
-       "score": 1.478821,
+       "score": 1.478822,
        "mom": 0.292543,
        "vol": 0.197822,
        "nombre": "Nasdaq-100"
@@ -11850,7 +11850,7 @@
       {
        "senal": "NVDA",
        "pos": 10,
-       "score": 1.210534,
+       "score": 1.210533,
        "mom": 0.477222,
        "vol": 0.394225,
        "nombre": "Nvidia"
@@ -11938,7 +11938,7 @@
       {
        "senal": "XLP",
        "pos": 21,
-       "score": 0.296866,
+       "score": 0.296867,
        "mom": 0.046016,
        "vol": 0.155007,
        "nombre": "Consumo básico"
@@ -11996,7 +11996,7 @@
        "pos": 28,
        "score": -0.197644,
        "mom": -0.092268,
-       "vol": 0.466842,
+       "vol": 0.466841,
        "nombre": "IBM"
       },
       {
@@ -12034,9 +12034,9 @@
       {
        "senal": "CRM",
        "pos": 33,
-       "score": -0.744358,
-       "mom": -0.329813,
-       "vol": 0.443085,
+       "score": -0.744359,
+       "mom": -0.329814,
+       "vol": 0.443084,
        "nombre": "Salesforce"
       },
       {
@@ -12098,7 +12098,7 @@
       {
        "senal": "GOOG",
        "pos": 2,
-       "score": 3.346658,
+       "score": 3.346659,
        "mom": 1.126827,
        "vol": 0.336702,
        "nombre": "Alphabet"
@@ -12106,9 +12106,9 @@
       {
        "senal": "DELL",
        "pos": 3,
-       "score": 2.696357,
+       "score": 2.696356,
        "mom": 2.4854,
-       "vol": 0.921762,
+       "vol": 0.921763,
        "nombre": "Dell Technologies"
       },
       {
@@ -12123,7 +12123,7 @@
        "senal": "VLO",
        "pos": 5,
        "score": 2.067794,
-       "mom": 0.867907,
+       "mom": 0.867906,
        "vol": 0.419726,
        "nombre": "Valero Energy"
       },
@@ -12138,7 +12138,7 @@
       {
        "senal": "QQQ",
        "pos": 7,
-       "score": 1.794193,
+       "score": 1.794192,
        "mom": 0.343361,
        "vol": 0.191373,
        "nombre": "Nasdaq-100"
@@ -12186,9 +12186,9 @@
       {
        "senal": "NVDA",
        "pos": 13,
-       "score": 0.948183,
+       "score": 0.948182,
        "mom": 0.336636,
-       "vol": 0.355032,
+       "vol": 0.355033,
        "nombre": "Nvidia"
       },
       {
@@ -12242,7 +12242,7 @@
       {
        "senal": "VNQ",
        "pos": 20,
-       "score": 0.730782,
+       "score": 0.730784,
        "mom": 0.10642,
        "vol": 0.145625,
        "nombre": "Inmobiliario"
@@ -12266,7 +12266,7 @@
       {
        "senal": "XLP",
        "pos": 23,
-       "score": 0.306954,
+       "score": 0.306955,
        "mom": 0.045107,
        "vol": 0.14695,
        "nombre": "Consumo básico"
@@ -12322,7 +12322,7 @@
       {
        "senal": "META",
        "pos": 30,
-       "score": -0.354819,
+       "score": -0.35482,
        "mom": -0.141032,
        "vol": 0.397476,
        "nombre": "Meta Platforms"
@@ -12410,15 +12410,15 @@
       {
        "senal": "DELL",
        "pos": 2,
-       "score": 2.396972,
+       "score": 2.396971,
        "mom": 2.287642,
-       "vol": 0.954388,
+       "vol": 0.954389,
        "nombre": "Dell Technologies"
       },
       {
        "senal": "VLO",
        "pos": 3,
-       "score": 2.335389,
+       "score": 2.335388,
        "mom": 0.929488,
        "vol": 0.398001,
        "nombre": "Valero Energy"
@@ -12426,7 +12426,7 @@
       {
        "senal": "GOOG",
        "pos": 4,
-       "score": 2.272732,
+       "score": 2.272731,
        "mom": 0.837286,
        "vol": 0.368405,
        "nombre": "Alphabet"
@@ -12434,9 +12434,9 @@
       {
        "senal": "VRT",
        "pos": 5,
-       "score": 1.98094,
+       "score": 1.980941,
        "mom": 1.302121,
-       "vol": 0.657325,
+       "vol": 0.657324,
        "nombre": "Vertiv"
       },
       {
@@ -12450,7 +12450,7 @@
       {
        "senal": "CSCO",
        "pos": 7,
-       "score": 1.780825,
+       "score": 1.780824,
        "mom": 0.754485,
        "vol": 0.423672,
        "nombre": "Cisco"
@@ -12458,7 +12458,7 @@
       {
        "senal": "LLY",
        "pos": 8,
-       "score": 1.654261,
+       "score": 1.654262,
        "mom": 0.632163,
        "vol": 0.382142,
        "nombre": "Eli Lilly"
@@ -12466,7 +12466,7 @@
       {
        "senal": "XLV",
        "pos": 9,
-       "score": 1.382183,
+       "score": 1.382184,
        "mom": 0.237684,
        "vol": 0.171963,
        "nombre": "Salud"
@@ -12474,7 +12474,7 @@
       {
        "senal": "QQQ",
        "pos": 10,
-       "score": 1.303095,
+       "score": 1.303094,
        "mom": 0.309617,
        "vol": 0.237601,
        "nombre": "Nasdaq-100"
@@ -12490,7 +12490,7 @@
       {
        "senal": "BAC",
        "pos": 12,
-       "score": 1.120233,
+       "score": 1.120232,
        "mom": 0.231674,
        "vol": 0.206809,
        "nombre": "Bank of America"
@@ -12556,7 +12556,7 @@
        "pos": 20,
        "score": 0.311456,
        "mom": 0.126421,
-       "vol": 0.405902,
+       "vol": 0.405903,
        "nombre": "Nvidia"
       },
       {
@@ -12714,7 +12714,7 @@
       {
        "senal": "VLO",
        "pos": 1,
-       "score": 2.850887,
+       "score": 2.850888,
        "mom": 1.10206,
        "vol": 0.386567,
        "nombre": "Valero Energy"
@@ -12722,7 +12722,7 @@
       {
        "senal": "DELL",
        "pos": 2,
-       "score": 2.260196,
+       "score": 2.260195,
        "mom": 2.360914,
        "vol": 1.044562,
        "nombre": "Dell Technologies"
@@ -12754,7 +12754,7 @@
       {
        "senal": "CSCO",
        "pos": 6,
-       "score": 1.58561,
+       "score": 1.585609,
        "mom": 0.713587,
        "vol": 0.45004,
        "nombre": "Cisco"
@@ -12794,23 +12794,23 @@
       {
        "senal": "BAC",
        "pos": 11,
-       "score": 1.185729,
+       "score": 1.18573,
        "mom": 0.247526,
-       "vol": 0.208754,
+       "vol": 0.208755,
        "nombre": "Bank of America"
       },
       {
        "senal": "XLV",
        "pos": 12,
        "score": 1.107679,
-       "mom": 0.203443,
+       "mom": 0.203442,
        "vol": 0.183666,
        "nombre": "Salud"
       },
       {
        "senal": "QQQ",
        "pos": 13,
-       "score": 0.831004,
+       "score": 0.831005,
        "mom": 0.211963,
        "vol": 0.255068,
        "nombre": "Nasdaq-100"
@@ -12859,7 +12859,7 @@
        "senal": "NVDA",
        "pos": 19,
        "score": 0.372562,
-       "mom": 0.154078,
+       "mom": 0.154079,
        "vol": 0.413565,
        "nombre": "Nvidia"
       },
@@ -12978,7 +12978,7 @@
       {
        "senal": "RELX",
        "pos": 34,
-       "score": -0.598476,
+       "score": -0.598475,
        "mom": -0.226194,
        "vol": 0.377951,
        "nombre": "RELX"
@@ -13034,7 +13034,7 @@
       {
        "senal": "DELL",
        "pos": 2,
-       "score": 3.123417,
+       "score": 3.123416,
        "mom": 2.257537,
        "vol": 0.722778,
        "nombre": "Dell Technologies"
@@ -13074,7 +13074,7 @@
       {
        "senal": "LLY",
        "pos": 7,
-       "score": 1.524168,
+       "score": 1.524167,
        "mom": 0.52559,
        "vol": 0.344838,
        "nombre": "Eli Lilly"
@@ -13106,7 +13106,7 @@
       {
        "senal": "GOOG",
        "pos": 11,
-       "score": 1.0236,
+       "score": 1.023599,
        "mom": 0.37987,
        "vol": 0.371112,
        "nombre": "Alphabet"
@@ -13114,7 +13114,7 @@
       {
        "senal": "VRT",
        "pos": 12,
-       "score": 0.966024,
+       "score": 0.966025,
        "mom": 0.716373,
        "vol": 0.741568,
        "nombre": "Vertiv"
@@ -13202,7 +13202,7 @@
       {
        "senal": "MSFT",
        "pos": 23,
-       "score": -0.02796,
+       "score": -0.027961,
        "mom": -0.012523,
        "vol": 0.447875,
        "nombre": "Microsoft"
@@ -13338,15 +13338,15 @@
       {
        "senal": "VLO",
        "pos": 1,
-       "score": 3.892415,
-       "mom": 1.334442,
-       "vol": 0.342832,
+       "score": 3.892416,
+       "mom": 1.334443,
+       "vol": 0.342831,
        "nombre": "Valero Energy"
       },
       {
        "senal": "DELL",
        "pos": 2,
-       "score": 2.904901,
+       "score": 2.9049,
        "mom": 2.350848,
        "vol": 0.80927,
        "nombre": "Dell Technologies"
@@ -13394,7 +13394,7 @@
       {
        "senal": "LLY",
        "pos": 8,
-       "score": 1.178204,
+       "score": 1.178203,
        "mom": 0.34944,
        "vol": 0.296587,
        "nombre": "Eli Lilly"
@@ -13402,7 +13402,7 @@
       {
        "senal": "XLV",
        "pos": 9,
-       "score": 1.057465,
+       "score": 1.057464,
        "mom": 0.187067,
        "vol": 0.176901,
        "nombre": "Salud"
@@ -13410,8 +13410,8 @@
       {
        "senal": "QQQ",
        "pos": 10,
-       "score": 0.927845,
-       "mom": 0.1815,
+       "score": 0.927844,
+       "mom": 0.181499,
        "vol": 0.195614,
        "nombre": "Nasdaq-100"
       },
@@ -13458,7 +13458,7 @@
       {
        "senal": "META",
        "pos": 16,
-       "score": 0.236142,
+       "score": 0.236141,
        "mom": 0.122295,
        "vol": 0.517888,
        "nombre": "Meta Platforms"
@@ -13522,9 +13522,9 @@
       {
        "senal": "CRM",
        "pos": 24,
-       "score": -0.183041,
+       "score": -0.183042,
        "mom": -0.110951,
-       "vol": 0.606153,
+       "vol": 0.606154,
        "nombre": "Salesforce"
       },
       {
@@ -13650,7 +13650,7 @@
       {
        "senal": "VLO",
        "pos": 1,
-       "score": 3.281438,
+       "score": 3.281437,
        "mom": 1.294502,
        "vol": 0.394492,
        "nombre": "Valero Energy"
@@ -13658,8 +13658,8 @@
       {
        "senal": "DELL",
        "pos": 2,
-       "score": 2.856348,
-       "mom": 2.215406,
+       "score": 2.856347,
+       "mom": 2.215405,
        "vol": 0.775608,
        "nombre": "Dell Technologies"
       },
@@ -13730,8 +13730,8 @@
       {
        "senal": "QQQ",
        "pos": 11,
-       "score": 0.637747,
-       "mom": 0.120282,
+       "score": 0.637746,
+       "mom": 0.120281,
        "vol": 0.188604,
        "nombre": "Nasdaq-100"
       },
@@ -13747,8 +13747,8 @@
        "senal": "VRT",
        "pos": 13,
        "score": 0.451208,
-       "mom": 0.294502,
-       "vol": 0.652696,
+       "mom": 0.294501,
+       "vol": 0.652695,
        "nombre": "Vertiv"
       },
       {
@@ -13762,7 +13762,7 @@
       {
        "senal": "MSFT",
        "pos": 15,
-       "score": 0.283235,
+       "score": 0.283236,
        "mom": 0.067501,
        "vol": 0.23832,
        "nombre": "Microsoft"
@@ -14268,312 +14268,312 @@
    ],
    "provisional": {
     "mesSenal": "2026-12",
-    "fechaSenal": "2026-12-18",
+    "fechaSenal": "2026-12-17",
     "mesDecision": "2027-01",
     "mesCartera": "2027-02",
     "ranking": [
      {
       "senal": "PANW",
       "pos": 1,
-      "score": 2.721039,
-      "mom": 1.804289,
-      "vol": 0.663088,
+      "score": 2.489561,
+      "mom": 1.633158,
+      "vol": 0.656002,
       "nombre": "Palo Alto Networks"
      },
      {
       "senal": "VLO",
       "pos": 2,
-      "score": 2.260564,
-      "mom": 1.014627,
-      "vol": 0.448838,
+      "score": 2.143757,
+      "mom": 0.950742,
+      "vol": 0.443494,
       "nombre": "Valero Energy"
      },
      {
       "senal": "DELL",
       "pos": 3,
-      "score": 2.134031,
-      "mom": 2.090392,
-      "vol": 0.979551,
+      "score": 2.115266,
+      "mom": 2.07505,
+      "vol": 0.980988,
       "nombre": "Dell Technologies"
      },
      {
       "senal": "CRWD",
       "pos": 4,
-      "score": 1.987791,
-      "mom": 1.354572,
-      "vol": 0.681446,
+      "score": 1.774581,
+      "mom": 1.184842,
+      "vol": 0.667674,
       "nombre": "CrowdStrike"
      },
      {
       "senal": "CSCO",
       "pos": 5,
-      "score": 1.502362,
-      "mom": 0.703708,
-      "vol": 0.468401,
+      "score": 1.351794,
+      "mom": 0.619758,
+      "vol": 0.45847,
       "nombre": "Cisco"
      },
      {
       "senal": "AMD",
       "pos": 6,
-      "score": 1.182879,
-      "mom": 1.133993,
-      "vol": 0.958672,
+      "score": 1.189916,
+      "mom": 1.142441,
+      "vol": 0.960102,
       "nombre": "AMD"
      },
      {
       "senal": "LLY",
       "pos": 7,
-      "score": 0.910181,
-      "mom": 0.27588,
-      "vol": 0.303104,
+      "score": 0.942989,
+      "mom": 0.285269,
+      "vol": 0.302516,
       "nombre": "Eli Lilly"
      },
      {
       "senal": "XLV",
       "pos": 8,
-      "score": 0.880427,
-      "mom": 0.172568,
-      "vol": 0.196005,
+      "score": 0.834567,
+      "mom": 0.163271,
+      "vol": 0.195636,
       "nombre": "Salud"
      },
      {
-      "senal": "XLE",
+      "senal": "RELX",
       "pos": 9,
-      "score": 0.747749,
-      "mom": 0.19991,
-      "vol": 0.267349,
-      "nombre": "Energía"
+      "score": 0.670466,
+      "mom": 0.180304,
+      "vol": 0.268924,
+      "nombre": "RELX"
      },
      {
-      "senal": "RELX",
+      "senal": "XLE",
       "pos": 10,
-      "score": 0.742793,
-      "mom": 0.194656,
-      "vol": 0.26206,
-      "nombre": "RELX"
+      "score": 0.65604,
+      "mom": 0.172442,
+      "vol": 0.262853,
+      "nombre": "Energía"
      },
      {
       "senal": "PLTR",
       "pos": 11,
-      "score": 0.705709,
-      "mom": 0.397537,
-      "vol": 0.563316,
+      "score": 0.59281,
+      "mom": 0.328877,
+      "vol": 0.554776,
       "nombre": "Palantir"
      },
      {
       "senal": "VNQ",
       "pos": 12,
-      "score": 0.612386,
-      "mom": 0.098042,
-      "vol": 0.160099,
+      "score": 0.539007,
+      "mom": 0.086319,
+      "vol": 0.160145,
       "nombre": "Inmobiliario"
      },
      {
       "senal": "ZS",
       "pos": 13,
-      "score": 0.580894,
-      "mom": 0.448128,
-      "vol": 0.771445,
+      "score": 0.454119,
+      "mom": 0.344483,
+      "vol": 0.758574,
       "nombre": "Zscaler"
      },
      {
       "senal": "XLP",
       "pos": 14,
-      "score": 0.520271,
-      "mom": 0.096038,
-      "vol": 0.184591,
+      "score": 0.409147,
+      "mom": 0.074312,
+      "vol": 0.181627,
       "nombre": "Consumo básico"
      },
      {
-      "senal": "LOGI",
+      "senal": "AVGO",
       "pos": 15,
-      "score": 0.322692,
-      "mom": 0.151983,
-      "vol": 0.470983,
+      "score": 0.289839,
+      "mom": 0.180785,
+      "vol": 0.623745,
+      "nombre": "Broadcom"
+     },
+     {
+      "senal": "LOGI",
+      "pos": 16,
+      "score": 0.245654,
+      "mom": 0.114677,
+      "vol": 0.466822,
       "nombre": "Logitech"
      },
      {
       "senal": "AMZN",
-      "pos": 16,
-      "score": 0.311874,
-      "mom": 0.111617,
-      "vol": 0.357892,
-      "nombre": "Amazon"
-     },
-     {
-      "senal": "AVGO",
       "pos": 17,
-      "score": 0.300178,
-      "mom": 0.186522,
-      "vol": 0.621369,
-      "nombre": "Broadcom"
+      "score": 0.236961,
+      "mom": 0.08412,
+      "vol": 0.354996,
+      "nombre": "Amazon"
      },
      {
       "senal": "QQQ",
       "pos": 18,
-      "score": 0.265861,
-      "mom": 0.089286,
-      "vol": 0.335837,
+      "score": 0.229258,
+      "mom": 0.076854,
+      "vol": 0.335228,
       "nombre": "Nasdaq-100"
      },
      {
       "senal": "MSFT",
       "pos": 19,
-      "score": 0.167819,
-      "mom": 0.055001,
-      "vol": 0.327743,
+      "score": 0.090113,
+      "mom": 0.029167,
+      "vol": 0.32367,
       "nombre": "Microsoft"
      },
      {
-      "senal": "SAP",
+      "senal": "VRT",
       "pos": 20,
-      "score": 0.038617,
-      "mom": 0.01121,
-      "vol": 0.290284,
-      "nombre": "SAP"
+      "score": 0.027171,
+      "mom": 0.023546,
+      "vol": 0.866595,
+      "nombre": "Vertiv"
      },
      {
-      "senal": "VRT",
+      "senal": "SAP",
       "pos": 21,
-      "score": 0.025456,
-      "mom": 0.021987,
-      "vol": 0.863731,
-      "nombre": "Vertiv"
+      "score": -0.027491,
+      "mom": -0.00797,
+      "vol": 0.289914,
+      "nombre": "SAP"
      },
      {
       "senal": "META",
       "pos": 22,
-      "score": -0.003689,
-      "mom": -0.001826,
-      "vol": 0.495105,
+      "score": -0.02905,
+      "mom": -0.014443,
+      "vol": 0.4972,
       "nombre": "Meta Platforms"
      },
      {
       "senal": "SMCI",
       "pos": 23,
-      "score": -0.145281,
-      "mom": -0.123133,
-      "vol": 0.847549,
+      "score": -0.14851,
+      "mom": -0.126074,
+      "vol": 0.848922,
       "nombre": "Super Micro Computer"
      },
      {
-      "senal": "IBM",
+      "senal": "TSLA",
       "pos": 24,
-      "score": -0.161576,
-      "mom": -0.056992,
-      "vol": 0.352727,
-      "nombre": "IBM"
+      "score": -0.227931,
+      "mom": -0.126345,
+      "vol": 0.554312,
+      "nombre": "Tesla"
      },
      {
-      "senal": "TSLA",
+      "senal": "IBM",
       "pos": 25,
-      "score": -0.163316,
-      "mom": -0.091378,
-      "vol": 0.559518,
-      "nombre": "Tesla"
+      "score": -0.262702,
+      "mom": -0.09277,
+      "vol": 0.353136,
+      "nombre": "IBM"
      },
      {
       "senal": "NVDA",
       "pos": 26,
-      "score": -0.319054,
-      "mom": -0.275474,
-      "vol": 0.863407,
+      "score": -0.319781,
+      "mom": -0.27634,
+      "vol": 0.864153,
       "nombre": "Nvidia"
      },
      {
       "senal": "MDB",
       "pos": 27,
-      "score": -0.338667,
-      "mom": -0.268521,
-      "vol": 0.792876,
+      "score": -0.344651,
+      "mom": -0.27353,
+      "vol": 0.793644,
       "nombre": "MongoDB"
      },
      {
       "senal": "ORCL",
       "pos": 28,
-      "score": -0.354915,
-      "mom": -0.256616,
-      "vol": 0.723034,
+      "score": -0.363486,
+      "mom": -0.263002,
+      "vol": 0.723556,
       "nombre": "Oracle"
      },
      {
-      "senal": "BAC",
-      "pos": 29,
-      "score": -0.412647,
-      "mom": -0.098688,
-      "vol": 0.239159,
-      "nombre": "Bank of America"
-     },
-     {
       "senal": "GOOG",
-      "pos": 30,
-      "score": -0.43755,
-      "mom": -0.178093,
-      "vol": 0.407022,
+      "pos": 29,
+      "score": -0.454007,
+      "mom": -0.18458,
+      "vol": 0.406557,
       "nombre": "Alphabet"
      },
      {
       "senal": "NOW",
-      "pos": 31,
-      "score": -0.471319,
-      "mom": -0.320485,
-      "vol": 0.679976,
+      "pos": 30,
+      "score": -0.475858,
+      "mom": -0.323648,
+      "vol": 0.680135,
       "nombre": "ServiceNow"
+     },
+     {
+      "senal": "BAC",
+      "pos": 31,
+      "score": -0.480445,
+      "mom": -0.113398,
+      "vol": 0.236027,
+      "nombre": "Bank of America"
      },
      {
       "senal": "ROOT",
       "pos": 32,
-      "score": -0.571414,
-      "mom": -0.367777,
-      "vol": 0.643627,
+      "score": -0.601512,
+      "mom": -0.385643,
+      "vol": 0.641123,
       "nombre": "Root"
      },
      {
       "senal": "CRM",
       "pos": 33,
-      "score": -0.637056,
-      "mom": -0.243648,
-      "vol": 0.382459,
+      "score": -0.632831,
+      "mom": -0.242625,
+      "vol": 0.383396,
       "nombre": "Salesforce"
      },
      {
       "senal": "LPL",
       "pos": 34,
-      "score": -0.730807,
-      "mom": -0.340076,
-      "vol": 0.465342,
+      "score": -0.716945,
+      "mom": -0.335013,
+      "vol": 0.467278,
       "nombre": "LG Display"
      },
      {
       "senal": "NFLX",
       "pos": 35,
-      "score": -0.782783,
-      "mom": -0.25506,
-      "vol": 0.325838,
+      "score": -0.830519,
+      "mom": -0.275602,
+      "vol": 0.331843,
       "nombre": "Netflix"
      },
      {
       "senal": "GLD",
       "pos": 36,
-      "score": -0.928365,
-      "mom": -0.249355,
-      "vol": 0.268596,
+      "score": -0.886674,
+      "mom": -0.23769,
+      "vol": 0.268069,
       "nombre": "Oro"
      },
      {
       "senal": "INTU",
       "pos": 37,
-      "score": -0.964378,
-      "mom": -0.435229,
-      "vol": 0.451306,
+      "score": -0.977816,
+      "mom": -0.444055,
+      "vol": 0.454129,
       "nombre": "Intuit"
      },
      {
       "senal": "BABA",
       "pos": 38,
-      "score": -1.28547,
-      "mom": -0.499336,
-      "vol": 0.388446,
+      "score": -1.258667,
+      "mom": -0.50255,
+      "vol": 0.399272,
       "nombre": "Alibaba"
      }
     ]
